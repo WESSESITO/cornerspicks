@@ -2,37 +2,37 @@
  "bot": "parley_picks",
  "nombre": "Parley Picks",
  "mercado": "Parley diario de fútbol (3 a 4 selecciones): resultado, ambos marcan, doble oportunidad o total de goles",
- "generado": "2026-11-22 06:03",
- "generado_iso": "2026-11-22T06:03:00-05:00",
+ "generado": "2026-11-23 06:33",
+ "generado_iso": "2026-11-23T06:33:00-05:00",
  "fuente_csv": "site-data/parley_picks.csv",
  "fuente_drive": "site-data/parley_picks_drive.csv",
  "resumen": {
-  "resueltas": 39,
-  "aciertos": 25,
+  "resueltas": 42,
+  "aciertos": 28,
   "errores": 14,
-  "pct": 64.1,
-  "unidades": 6.8,
-  "roi": 17.44,
-  "cuota_media": 2.0,
-  "total": 42,
+  "pct": 66.67,
+  "unidades": 5.76,
+  "roi": 13.71,
+  "cuota_media": 1.95,
+  "total": 45,
   "pendientes": 3,
   "otros": 0,
-  "con_cuota": 39,
+  "con_cuota": 42,
   "sin_cuota": 0
  },
  "resumen_selecciones": {
-  "resueltas": 91,
-  "aciertos": 75,
+  "resueltas": 97,
+  "aciertos": 81,
   "errores": 16,
-  "pct": 82.42,
+  "pct": 83.51,
   "unidades": 0.0,
   "roi": null,
-  "cuota_media": 1.34,
-  "total": 97,
+  "cuota_media": 1.33,
+  "total": 103,
   "pendientes": 6,
   "otros": 0,
   "con_cuota": 0,
-  "sin_cuota": 91
+  "sin_cuota": 97
  },
  "por_tipo": [
   {
@@ -56,8 +56,8 @@
    "aciertos": 9,
    "errores": 6,
    "pct": 60.0,
-   "unidades": -0.6,
-   "roi": -4.0,
+   "unidades": -2.25,
+   "roi": -15.0,
    "cuota_media": 1.52,
    "total": 15,
    "pendientes": 0,
@@ -84,18 +84,18 @@
  "por_mercado": [
   {
    "grupo": "1X2",
-   "resueltas": 31,
-   "aciertos": 27,
+   "resueltas": 34,
+   "aciertos": 30,
    "errores": 4,
-   "pct": 87.1,
+   "pct": 88.24,
    "unidades": 0.0,
    "roi": null,
    "cuota_media": 1.27,
    "total": 34,
-   "pendientes": 3,
+   "pendientes": 0,
    "otros": 0,
    "con_cuota": 0,
-   "sin_cuota": 31
+   "sin_cuota": 34
   },
   {
    "grupo": "Total goles",
@@ -121,8 +121,8 @@
    "unidades": 0.0,
    "roi": null,
    "cuota_media": 1.23,
-   "total": 14,
-   "pendientes": 0,
+   "total": 15,
+   "pendientes": 1,
    "otros": 0,
    "con_cuota": 0,
    "sin_cuota": 14
@@ -158,6 +158,21 @@
    "sin_cuota": 4
   },
   {
+   "grupo": "Total goles (90 min)",
+   "resueltas": 4,
+   "aciertos": 3,
+   "errores": 1,
+   "pct": 75.0,
+   "unidades": 0.0,
+   "roi": null,
+   "cuota_media": 1.28,
+   "total": 9,
+   "pendientes": 5,
+   "otros": 0,
+   "con_cuota": 0,
+   "sin_cuota": 4
+  },
+  {
    "grupo": "Ambos marcan",
    "resueltas": 2,
    "aciertos": 1,
@@ -183,21 +198,6 @@
    "cuota_media": 1.62,
    "total": 1,
    "pendientes": 0,
-   "otros": 0,
-   "con_cuota": 0,
-   "sin_cuota": 1
-  },
-  {
-   "grupo": "Total goles (90 min)",
-   "resueltas": 1,
-   "aciertos": 0,
-   "errores": 1,
-   "pct": 0.0,
-   "unidades": 0.0,
-   "roi": null,
-   "cuota_media": 1.52,
-   "total": 4,
-   "pendientes": 3,
    "otros": 0,
    "con_cuota": 0,
    "sin_cuota": 1
@@ -378,11 +378,11 @@
    "fecha": "2026-11-16",
    "dia_picks": 1,
    "dia_aciertos": 0,
-   "dia_unidades": -1.0,
+   "dia_unidades": -1.5,
    "acum_resueltas": 35,
    "acum_aciertos": 22,
    "acum_pct": 62.86,
-   "acum_unidades": 5.82
+   "acum_unidades": 5.32
   },
   {
    "fecha": "2026-11-18",
@@ -392,7 +392,7 @@
    "acum_resueltas": 36,
    "acum_aciertos": 23,
    "acum_pct": 63.89,
-   "acum_unidades": 6.77
+   "acum_unidades": 6.27
   },
   {
    "fecha": "2026-11-20",
@@ -402,17 +402,27 @@
    "acum_resueltas": 37,
    "acum_aciertos": 24,
    "acum_pct": 64.86,
-   "acum_unidades": 7.28
+   "acum_unidades": 6.78
   },
   {
    "fecha": "2026-11-21",
    "dia_picks": 2,
    "dia_aciertos": 1,
-   "dia_unidades": -0.48,
+   "dia_unidades": -2.13,
    "acum_resueltas": 39,
    "acum_aciertos": 25,
    "acum_pct": 64.1,
-   "acum_unidades": 6.8
+   "acum_unidades": 4.65
+  },
+  {
+   "fecha": "2026-11-22",
+   "dia_picks": 3,
+   "dia_aciertos": 3,
+   "dia_unidades": 1.11,
+   "acum_resueltas": 42,
+   "acum_aciertos": 28,
+   "acum_pct": 66.67,
+   "acum_unidades": 5.76
   }
  ],
  "pendientes_lista": [
@@ -421,8 +431,9 @@
   "Parley muy_conservador (P3) · 2 selecciones"
  ],
  "avisos": [
-  "2026-11-15 P2: está en la hoja de Drive y no en el CSV del bot; no se añade (no se mezclan fuentes de selecciones)",
-  "2026-11-15 P3: está en la hoja de Drive y no en el CSV del bot; no se añade (no se mezclan fuentes de selecciones)"
+  "2026-11-22 P1: cuota del CSV 1.31 ≠ Drive 1.37; se usa el CSV",
+  "2026-11-22 P2: cuota del CSV 1.28 ≠ Drive 1.38; se usa el CSV",
+  "2026-11-22 P3: cuota del CSV 1.52 ≠ Drive 1.6; se usa el CSV"
  ],
  "picks": [
   {
@@ -2205,7 +2216,7 @@
    "cuota_registrada": true,
    "cuota_origen": "csv",
    "resultado": "error",
-   "unidades": -1.0,
+   "unidades": -1.5,
    "selecciones": [
     {
      "partido": "Somalia vs Ghana",
@@ -2381,7 +2392,7 @@
    "cuota_registrada": true,
    "cuota_origen": "csv",
    "resultado": "error",
-   "unidades": -1.0,
+   "unidades": -2.65,
    "selecciones": [
     {
      "partido": "Real Madrid vs Celta Vigo",
@@ -2424,11 +2435,11 @@
    "partido": "Parley muy_conservador (P1) · 2 selecciones",
    "competencia": "Süper Lig (Turquía) · Ligue 1",
    "n_selecciones": 2,
-   "cuota": 1.37,
+   "cuota": 1.31,
    "cuota_registrada": true,
    "cuota_origen": "csv",
-   "resultado": "pendiente",
-   "unidades": null,
+   "resultado": "acierto",
+   "unidades": 0.31,
    "selecciones": [
     {
      "partido": "Trabzonspor vs Eyüpspor",
@@ -2436,11 +2447,11 @@
      "seleccion": "Trabzonspor gana",
      "mercado": "1X2",
      "cuota": 1.16,
-     "resultado_partido": "",
-     "estado": "pendiente",
+     "resultado_partido": "1-0",
+     "estado": "acierto",
      "hora": "11:00",
      "iso": "2026-11-22T11:00:00-05:00",
-     "notas": "11:00 COT (fin ~12:55). Rango 1.09-1.16 (prom 1.12; DK 1.11; una casa de apuestas 1.09); una casa de apuestas es la mejor. OddsSafari (feed una casa de apuestas, no confirmado una casa de apuestas CO) + DK vía ESPN; una casa de apuestas/una casa de apuestas/una casa de apuestas sin cuota verificada. Prob est 87% (mín 1.15; valor solo en una casa de apuestas). Trabzon local 5-0-0 GF15 GC1; Eyüp visitante 0-0-5 GF1 GC19 (3 GF en 11). Contra: bajas Franculino, Malinovskyi, Batagov, Nwaiwu (susp.); modelo Goalystats 83%. una casa de apuestas P1 1.5u ($45.000). Primera pierna; sin cobertura en esta."
+     "notas": "11:00 COT (fin ~12:55). Rango 1.09-1.16 (prom 1.12; DK 1.11; una casa de apuestas 1.09); una casa de apuestas es la mejor. OddsSafari (feed una casa de apuestas, no confirmado una casa de apuestas CO) + DK vía ESPN; una casa de apuestas/una casa de apuestas/una casa de apuestas sin cuota verificada. Prob est 87% (mín 1.15; valor solo en una casa de apuestas). Trabzon local 5-0-0 GF15 GC1; Eyüp visitante 0-0-5 GF1 GC19 (3 GF en 11). Contra: bajas Franculino, Malinovskyi, Batagov, Nwaiwu (susp.); modelo Goalystats 83%. una casa de apuestas P1 1.5u ($45.000). Primera pierna; sin cobertura en esta. | Jugada por Wesley: 1.5u = $45.000 @1.31 real (una casa de apuestas sugerido, asumido), sin cobertura, ganada; +$13.950."
     },
     {
      "partido": "Marseille vs Le Mans",
@@ -2448,15 +2459,15 @@
      "seleccion": "Más de 1.5 goles",
      "mercado": "Total goles (90 min)",
      "cuota": 1.18,
-     "resultado_partido": "",
-     "estado": "pendiente",
+     "resultado_partido": "2-3",
+     "estado": "acierto",
      "hora": "14:45",
      "iso": "2026-11-22T14:45:00-05:00",
-     "notas": "14:45 COT (fin ~16:40), ÚLTIMA pierna. Rango 1.13-1.18 (prom ~1.16). OddsSafari (feed una casa de apuestas, no confirmado una casa de apuestas CO) + DK vía ESPN; una casa de apuestas/una casa de apuestas/una casa de apuestas sin cuota verificada. Prob est 90% (mín 1.11). Le Mans 10/10 con más de 1.5 y marcó en los 10; OM 9/10; OM sin Emerson ni Cornelius. Contra: OM juega Europa League; Le Mans empata mucho. Total P1 1.37 (mín 1.28); una casa de apuestas 1.5u; cobertura 0.30u ($9.000) a Menos de 1.5 Marseille-Le Mans @4.75 una casa de apuestas (vale si h>=3.80) tras ganar Trabzon y antes de 14:45."
+     "notas": "14:45 COT (fin ~16:40), ÚLTIMA pierna. Rango 1.13-1.18 (prom ~1.16). OddsSafari (feed una casa de apuestas, no confirmado una casa de apuestas CO) + DK vía ESPN; una casa de apuestas/una casa de apuestas/una casa de apuestas sin cuota verificada. Prob est 90% (mín 1.11). Le Mans 10/10 con más de 1.5 y marcó en los 10; OM 9/10; OM sin Emerson ni Cornelius. Contra: OM juega Europa League; Le Mans empata mucho. Total P1 1.37 (mín 1.28); una casa de apuestas 1.5u; cobertura 0.30u ($9.000) a Menos de 1.5 Marseille-Le Mans @4.75 una casa de apuestas (vale si h>=3.80) tras ganar Trabzon y antes de 14:45. | Jugada por Wesley: 1.5u = $45.000 @1.31 real (una casa de apuestas sugerido, asumido), sin cobertura, ganada; +$13.950."
     }
    ],
    "argumento": {
-    "texto": "Trabzonspor vs Eyüpspor: Trabzonspor gana — 11:00 COT (fin ~12:55). Rango 1.09-1.16 (prom 1.12; DK 1.11; una casa de apuestas 1.09); una casa de apuestas es la mejor. OddsSafari (feed una casa de apuestas, no confirmado una casa de apuestas CO) + DK vía ESPN; una casa de apuestas/una casa de apuestas/una casa de apuestas sin cuota verificada. Prob est 87% (mín 1.15; valor solo en una casa de apuestas). Trabzon local 5-0-0 GF15 GC1; Eyüp visitante 0-0-5 GF1 GC19 (3 GF en 11). Contra: bajas Franculino, Malinovskyi, Batagov, Nwaiwu (susp.); modelo Goalystats 83%. una casa de apuestas P1 1.5u ($45.000). Primera pierna; sin cobertura en esta. Marseille vs Le Mans: Más de 1.5 goles — 14:45 COT (fin ~16:40), ÚLTIMA pierna. Rango 1.13-1.18 (prom ~1.16). OddsSafari (feed una casa de apuestas, no confirmado una casa de apuestas CO) + DK vía ESPN; una casa de apuestas/una casa de apuestas/una casa de apuestas sin cuota verificada. Prob est 90% (mín 1.11). Le Mans 10/10 con más de 1.5 y marcó en los 10; OM 9/10; OM sin Emerson ni Cornelius. Contra: OM juega Europa League; Le Mans empata mucho. Total P1 1.37 (mín 1.28); una casa de apuestas 1.5u; cobertura 0.30u ($9.000) a Menos de 1.5 Marseille-Le Mans @4.75 una casa de apuestas (vale si h>=3.80) tras ganar Trabzon y antes de 14:45.",
+    "texto": "Trabzonspor vs Eyüpspor: Trabzonspor gana — 11:00 COT (fin ~12:55). Rango 1.09-1.16 (prom 1.12; DK 1.11; una casa de apuestas 1.09); una casa de apuestas es la mejor. OddsSafari (feed una casa de apuestas, no confirmado una casa de apuestas CO) + DK vía ESPN; una casa de apuestas/una casa de apuestas/una casa de apuestas sin cuota verificada. Prob est 87% (mín 1.15; valor solo en una casa de apuestas). Trabzon local 5-0-0 GF15 GC1; Eyüp visitante 0-0-5 GF1 GC19 (3 GF en 11). Contra: bajas Franculino, Malinovskyi, Batagov, Nwaiwu (susp.); modelo Goalystats 83%. una casa de apuestas P1 1.5u ($45.000). Primera pierna; sin cobertura en esta. | Jugada por Wesley: 1.5u = $45.000 @1.31 real (una casa de apuestas sugerido, asumido), sin cobertura, ganada; +$13.950. Marseille vs Le Mans: Más de 1.5 goles — 14:45 COT (fin ~16:40), ÚLTIMA pierna. Rango 1.13-1.18 (prom ~1.16). OddsSafari (feed una casa de apuestas, no confirmado una casa de apuestas CO) + DK vía ESPN; una casa de apuestas/una casa de apuestas/una casa de apuestas sin cuota verificada. Prob est 90% (mín 1.11). Le Mans 10/10 con más de 1.5 y marcó en los 10; OM 9/10; OM sin Emerson ni Cornelius. Contra: OM juega Europa League; Le Mans empata mucho. Total P1 1.37 (mín 1.28); una casa de apuestas 1.5u; cobertura 0.30u ($9.000) a Menos de 1.5 Marseille-Le Mans @4.75 una casa de apuestas (vale si h>=3.80) tras ganar Trabzon y antes de 14:45. | Jugada por Wesley: 1.5u = $45.000 @1.31 real (una casa de apuestas sugerido, asumido), sin cobertura, ganada; +$13.950.",
     "detalle": "",
     "origen": "bot"
    }
@@ -2471,11 +2482,11 @@
    "partido": "Parley muy_conservador (P2) · 2 selecciones",
    "competencia": "LaLiga · Serie A",
    "n_selecciones": 2,
-   "cuota": 1.38,
+   "cuota": 1.28,
    "cuota_registrada": true,
    "cuota_origen": "csv",
-   "resultado": "pendiente",
-   "unidades": null,
+   "resultado": "acierto",
+   "unidades": 0.28,
    "selecciones": [
     {
      "partido": "Barcelona vs Villarreal",
@@ -2483,11 +2494,11 @@
      "seleccion": "Barcelona gana",
      "mercado": "1X2",
      "cuota": 1.21,
-     "resultado_partido": "",
-     "estado": "pendiente",
+     "resultado_partido": "3-2",
+     "estado": "acierto",
      "hora": "08:00",
      "iso": "2026-11-22T08:00:00-05:00",
-     "notas": "08:00 COT (fin ~09:55). Rango 1.17-1.23 (prom 1.19; DK 1.19). OddsSafari (feed una casa de apuestas, no confirmado una casa de apuestas CO) + DK vía ESPN; una casa de apuestas/una casa de apuestas/una casa de apuestas sin cuota verificada. Prob est 85% (mín 1.18). Barça 11-0-1 (local 5-0-1 GF24 GC7, 10/12 por 2+); Villarreal 4-3-5 (visitante 2-2-2). Contra: Barça perdió 1-2 vs Real Madrid y 2-4 en PSG en sus últimos 4; baja Christensen; Champions a mitad de semana. una casa de apuestas P2 1u ($30.000). Primera pierna."
+     "notas": "08:00 COT (fin ~09:55). Rango 1.17-1.23 (prom 1.19; DK 1.19). OddsSafari (feed una casa de apuestas, no confirmado una casa de apuestas CO) + DK vía ESPN; una casa de apuestas/una casa de apuestas/una casa de apuestas sin cuota verificada. Prob est 85% (mín 1.18). Barça 11-0-1 (local 5-0-1 GF24 GC7, 10/12 por 2+); Villarreal 4-3-5 (visitante 2-2-2). Contra: Barça perdió 1-2 vs Real Madrid y 2-4 en PSG en sus últimos 4; baja Christensen; Champions a mitad de semana. una casa de apuestas P2 1u ($30.000). Primera pierna. | Jugada por Wesley: 1u = $30.000 @1.28 real (una casa de apuestas sugerido, asumido), sin cobertura, ganada; +$8.400."
     },
     {
      "partido": "AC Milan vs Frosinone",
@@ -2495,15 +2506,15 @@
      "seleccion": "Más de 1.5 goles",
      "mercado": "Total goles (90 min)",
      "cuota": 1.14,
-     "resultado_partido": "",
-     "estado": "pendiente",
+     "resultado_partido": "5-1",
+     "estado": "acierto",
      "hora": "12:00",
      "iso": "2026-11-22T12:00:00-05:00",
-     "notas": "12:00 COT (fin ~13:55), ÚLTIMA pierna. Rango 1.09-1.14. OddsSafari (feed una casa de apuestas, no confirmado una casa de apuestas CO) + DK vía ESPN; una casa de apuestas/una casa de apuestas/una casa de apuestas sin cuota verificada. Prob est 90% (mín 1.11). Milan 11/11 con más de 1.5; Frosinone 9/11 (GF24 GC15); Milan sin Gabbia ni Tomori. Contra: Frosinone sin su goleador Raimondo. Total P2 1.38 (mín 1.31); una casa de apuestas 1u; cobertura 0.15u ($4.500) a Menos de 1.5 Milan-Frosinone @5.50 una casa de apuestas (vale si h>=4.30) tras ganar Barça y antes de 12:00."
+     "notas": "12:00 COT (fin ~13:55), ÚLTIMA pierna. Rango 1.09-1.14. OddsSafari (feed una casa de apuestas, no confirmado una casa de apuestas CO) + DK vía ESPN; una casa de apuestas/una casa de apuestas/una casa de apuestas sin cuota verificada. Prob est 90% (mín 1.11). Milan 11/11 con más de 1.5; Frosinone 9/11 (GF24 GC15); Milan sin Gabbia ni Tomori. Contra: Frosinone sin su goleador Raimondo. Total P2 1.38 (mín 1.31); una casa de apuestas 1u; cobertura 0.15u ($4.500) a Menos de 1.5 Milan-Frosinone @5.50 una casa de apuestas (vale si h>=4.30) tras ganar Barça y antes de 12:00. | Jugada por Wesley: 1u = $30.000 @1.28 real (una casa de apuestas sugerido, asumido), sin cobertura, ganada; +$8.400."
     }
    ],
    "argumento": {
-    "texto": "Barcelona vs Villarreal: Barcelona gana — 08:00 COT (fin ~09:55). Rango 1.17-1.23 (prom 1.19; DK 1.19). OddsSafari (feed una casa de apuestas, no confirmado una casa de apuestas CO) + DK vía ESPN; una casa de apuestas/una casa de apuestas/una casa de apuestas sin cuota verificada. Prob est 85% (mín 1.18). Barça 11-0-1 (local 5-0-1 GF24 GC7, 10/12 por 2+); Villarreal 4-3-5 (visitante 2-2-2). Contra: Barça perdió 1-2 vs Real Madrid y 2-4 en PSG en sus últimos 4; baja Christensen; Champions a mitad de semana. una casa de apuestas P2 1u ($30.000). Primera pierna. AC Milan vs Frosinone: Más de 1.5 goles — 12:00 COT (fin ~13:55), ÚLTIMA pierna. Rango 1.09-1.14. OddsSafari (feed una casa de apuestas, no confirmado una casa de apuestas CO) + DK vía ESPN; una casa de apuestas/una casa de apuestas/una casa de apuestas sin cuota verificada. Prob est 90% (mín 1.11). Milan 11/11 con más de 1.5; Frosinone 9/11 (GF24 GC15); Milan sin Gabbia ni Tomori. Contra: Frosinone sin su goleador Raimondo. Total P2 1.38 (mín 1.31); una casa de apuestas 1u; cobertura 0.15u ($4.500) a Menos de 1.5 Milan-Frosinone @5.50 una casa de apuestas (vale si h>=4.30) tras ganar Barça y antes de 12:00.",
+    "texto": "Barcelona vs Villarreal: Barcelona gana — 08:00 COT (fin ~09:55). Rango 1.17-1.23 (prom 1.19; DK 1.19). OddsSafari (feed una casa de apuestas, no confirmado una casa de apuestas CO) + DK vía ESPN; una casa de apuestas/una casa de apuestas/una casa de apuestas sin cuota verificada. Prob est 85% (mín 1.18). Barça 11-0-1 (local 5-0-1 GF24 GC7, 10/12 por 2+); Villarreal 4-3-5 (visitante 2-2-2). Contra: Barça perdió 1-2 vs Real Madrid y 2-4 en PSG en sus últimos 4; baja Christensen; Champions a mitad de semana. una casa de apuestas P2 1u ($30.000). Primera pierna. | Jugada por Wesley: 1u = $30.000 @1.28 real (una casa de apuestas sugerido, asumido), sin cobertura, ganada; +$8.400. AC Milan vs Frosinone: Más de 1.5 goles — 12:00 COT (fin ~13:55), ÚLTIMA pierna. Rango 1.09-1.14. OddsSafari (feed una casa de apuestas, no confirmado una casa de apuestas CO) + DK vía ESPN; una casa de apuestas/una casa de apuestas/una casa de apuestas sin cuota verificada. Prob est 90% (mín 1.11). Milan 11/11 con más de 1.5; Frosinone 9/11 (GF24 GC15); Milan sin Gabbia ni Tomori. Contra: Frosinone sin su goleador Raimondo. Total P2 1.38 (mín 1.31); una casa de apuestas 1u; cobertura 0.15u ($4.500) a Menos de 1.5 Milan-Frosinone @5.50 una casa de apuestas (vale si h>=4.30) tras ganar Barça y antes de 12:00. | Jugada por Wesley: 1u = $30.000 @1.28 real (una casa de apuestas sugerido, asumido), sin cobertura, ganada; +$8.400.",
     "detalle": "",
     "origen": "bot"
    }
@@ -2518,11 +2529,11 @@
    "partido": "Parley muy_conservador (P3) · 2 selecciones",
    "competencia": "Super League Grecia · LaLiga",
    "n_selecciones": 2,
-   "cuota": 1.6,
+   "cuota": 1.52,
    "cuota_registrada": true,
    "cuota_origen": "csv",
-   "resultado": "pendiente",
-   "unidades": null,
+   "resultado": "acierto",
+   "unidades": 0.52,
    "selecciones": [
     {
      "partido": "Panathinaikos vs OFI Creta",
@@ -2530,11 +2541,11 @@
      "seleccion": "Panathinaikos gana",
      "mercado": "1X2",
      "cuota": 1.26,
-     "resultado_partido": "",
-     "estado": "pendiente",
+     "resultado_partido": "2-0",
+     "estado": "acierto",
      "hora": "10:30",
      "iso": "2026-11-22T10:30:00-05:00",
-     "notas": "10:30 COT (fin ~12:25). Rango 1.20-1.27 (prom 1.23; DK 1.22). OddsSafari (feed una casa de apuestas, no confirmado una casa de apuestas CO) + DK vía ESPN; una casa de apuestas/una casa de apuestas/una casa de apuestas sin cuota verificada. Prob est 82% (mín 1.22). Pana 9-0-1, local 5-0-0 GF16 GC3 (todas por 2+), 5 victorias seguidas. OFI visitante 2-0-3. Contra: OFI ganó en casa de Olympiacos y a PAOK; ambos con copa europea el jueves; bajas Pana Pantelidis, Ounai, Ingason. una casa de apuestas P3 1u ($30.000). Primera pierna."
+     "notas": "10:30 COT (fin ~12:25). Rango 1.20-1.27 (prom 1.23; DK 1.22). OddsSafari (feed una casa de apuestas, no confirmado una casa de apuestas CO) + DK vía ESPN; una casa de apuestas/una casa de apuestas/una casa de apuestas sin cuota verificada. Prob est 82% (mín 1.22). Pana 9-0-1, local 5-0-0 GF16 GC3 (todas por 2+), 5 victorias seguidas. OFI visitante 2-0-3. Contra: OFI ganó en casa de Olympiacos y a PAOK; ambos con copa europea el jueves; bajas Pana Pantelidis, Ounai, Ingason. una casa de apuestas P3 1u ($30.000). Primera pierna. | Jugada por Wesley: 0.33u = $9.900 @1.52 real, sin cobertura, ganada; +$5.150."
     },
     {
      "partido": "Getafe vs Atlético de Madrid",
@@ -2542,15 +2553,156 @@
      "seleccion": "Menos de 3.5 goles",
      "mercado": "Total goles (90 min)",
      "cuota": 1.27,
-     "resultado_partido": "",
-     "estado": "pendiente",
+     "resultado_partido": "0-3",
+     "estado": "acierto",
      "hora": "15:00",
      "iso": "2026-11-22T15:00:00-05:00",
-     "notas": "15:00 COT (fin ~16:55), ÚLTIMA pierna. Rango 1.22-1.28. OddsSafari (feed una casa de apuestas, no confirmado una casa de apuestas CO) + DK vía ESPN; una casa de apuestas/una casa de apuestas/una casa de apuestas sin cuota verificada. Prob est 81% (mín 1.23). Getafe 10/12 con menos de 3.5 (8 GF en 12; local GC4 en 6); Atlético 9/12 (visitante 5/6). Atlético sin Lookman, C. Romero, Pubill; Getafe sin Gudelj (susp.), Uche, Juanmi. Contra: 2 de los últimos 4 de Getafe tuvieron 4 goles (0-4 Athletic, 3-1 Sevilla). Total P3 1.60 (mín 1.50); una casa de apuestas 1u; cobertura 0.30u ($9.000) a Más de 3.5 Getafe-Atlético @3.65 una casa de apuestas (una casa de apuestas 4.00; vale si h>=2.60) tras ganar Pana y antes de 15:00."
+     "notas": "15:00 COT (fin ~16:55), ÚLTIMA pierna. Rango 1.22-1.28. OddsSafari (feed una casa de apuestas, no confirmado una casa de apuestas CO) + DK vía ESPN; una casa de apuestas/una casa de apuestas/una casa de apuestas sin cuota verificada. Prob est 81% (mín 1.23). Getafe 10/12 con menos de 3.5 (8 GF en 12; local GC4 en 6); Atlético 9/12 (visitante 5/6). Atlético sin Lookman, C. Romero, Pubill; Getafe sin Gudelj (susp.), Uche, Juanmi. Contra: 2 de los últimos 4 de Getafe tuvieron 4 goles (0-4 Athletic, 3-1 Sevilla). Total P3 1.60 (mín 1.50); una casa de apuestas 1u; cobertura 0.30u ($9.000) a Más de 3.5 Getafe-Atlético @3.65 una casa de apuestas (una casa de apuestas 4.00; vale si h>=2.60) tras ganar Pana y antes de 15:00. | Jugada por Wesley: 0.33u = $9.900 @1.52 real, sin cobertura, ganada; +$5.150."
     }
    ],
    "argumento": {
-    "texto": "Panathinaikos vs OFI Creta: Panathinaikos gana — 10:30 COT (fin ~12:25). Rango 1.20-1.27 (prom 1.23; DK 1.22). OddsSafari (feed una casa de apuestas, no confirmado una casa de apuestas CO) + DK vía ESPN; una casa de apuestas/una casa de apuestas/una casa de apuestas sin cuota verificada. Prob est 82% (mín 1.22). Pana 9-0-1, local 5-0-0 GF16 GC3 (todas por 2+), 5 victorias seguidas. OFI visitante 2-0-3. Contra: OFI ganó en casa de Olympiacos y a PAOK; ambos con copa europea el jueves; bajas Pana Pantelidis, Ounai, Ingason. una casa de apuestas P3 1u ($30.000). Primera pierna. Getafe vs Atlético de Madrid: Menos de 3.5 goles — 15:00 COT (fin ~16:55), ÚLTIMA pierna. Rango 1.22-1.28. OddsSafari (feed una casa de apuestas, no confirmado una casa de apuestas CO) + DK vía ESPN; una casa de apuestas/una casa de apuestas/una casa de apuestas sin cuota verificada. Prob est 81% (mín 1.23). Getafe 10/12 con menos de 3.5 (8 GF en 12; local GC4 en 6); Atlético 9/12 (visitante 5/6). Atlético sin Lookman, C. Romero, Pubill; Getafe sin Gudelj (susp.), Uche, Juanmi. Contra: 2 de los últimos 4 de Getafe tuvieron 4 goles (0-4 Athletic, 3-1 Sevilla). Total P3 1.60 (mín 1.50); una casa de apuestas 1u; cobertura 0.30u ($9.000) a Más de 3.5 Getafe-Atlético @3.65 una casa de apuestas (una casa de apuestas 4.00; vale si h>=2.60) tras ganar Pana y antes de 15:00.",
+    "texto": "Panathinaikos vs OFI Creta: Panathinaikos gana — 10:30 COT (fin ~12:25). Rango 1.20-1.27 (prom 1.23; DK 1.22). OddsSafari (feed una casa de apuestas, no confirmado una casa de apuestas CO) + DK vía ESPN; una casa de apuestas/una casa de apuestas/una casa de apuestas sin cuota verificada. Prob est 82% (mín 1.22). Pana 9-0-1, local 5-0-0 GF16 GC3 (todas por 2+), 5 victorias seguidas. OFI visitante 2-0-3. Contra: OFI ganó en casa de Olympiacos y a PAOK; ambos con copa europea el jueves; bajas Pana Pantelidis, Ounai, Ingason. una casa de apuestas P3 1u ($30.000). Primera pierna. | Jugada por Wesley: 0.33u = $9.900 @1.52 real, sin cobertura, ganada; +$5.150. Getafe vs Atlético de Madrid: Menos de 3.5 goles — 15:00 COT (fin ~16:55), ÚLTIMA pierna. Rango 1.22-1.28. OddsSafari (feed una casa de apuestas, no confirmado una casa de apuestas CO) + DK vía ESPN; una casa de apuestas/una casa de apuestas/una casa de apuestas sin cuota verificada. Prob est 81% (mín 1.23). Getafe 10/12 con menos de 3.5 (8 GF en 12; local GC4 en 6); Atlético 9/12 (visitante 5/6). Atlético sin Lookman, C. Romero, Pubill; Getafe sin Gudelj (susp.), Uche, Juanmi. Contra: 2 de los últimos 4 de Getafe tuvieron 4 goles (0-4 Athletic, 3-1 Sevilla). Total P3 1.60 (mín 1.50); una casa de apuestas 1u; cobertura 0.30u ($9.000) a Más de 3.5 Getafe-Atlético @3.65 una casa de apuestas (una casa de apuestas 4.00; vale si h>=2.60) tras ganar Pana y antes de 15:00. | Jugada por Wesley: 0.33u = $9.900 @1.52 real, sin cobertura, ganada; +$5.150.",
+    "detalle": "",
+    "origen": "bot"
+   }
+  },
+  {
+   "fecha": "2026-11-23",
+   "hora": "12:00",
+   "iso": "2026-11-23T12:00:00-05:00",
+   "parley": "P1",
+   "tipo": "muy_conservador",
+   "tipo_nombre": "muy_conservador",
+   "partido": "Parley muy_conservador (P1) · 2 selecciones",
+   "competencia": "Süper Lig (Turquía) · Serie A",
+   "n_selecciones": 2,
+   "cuota": 1.42,
+   "cuota_registrada": true,
+   "cuota_origen": "csv",
+   "resultado": "pendiente",
+   "unidades": null,
+   "selecciones": [
+    {
+     "partido": "Istanbul Basaksehir vs Çorum FK",
+     "competencia": "Süper Lig (Turquía)",
+     "seleccion": "Más de 1.5 goles",
+     "mercado": "Total goles (90 min)",
+     "cuota": 1.19,
+     "resultado_partido": "",
+     "estado": "pendiente",
+     "hora": "12:00",
+     "iso": "2026-11-23T12:00:00-05:00",
+     "notas": "12:00 COT (fin ~13:55), primera pierna. Rango 1.14-1.19 (una casa de apuestas/Novibet 1.19 la mejor; una casa de apuestas 1.167). OddsSafari (feed una casa de apuestas, no confirmado una casa de apuestas CO) + una casa de apuestas vía ESPN; una casa de apuestas/una casa de apuestas/una casa de apuestas sin cuota verificada (no están en el feed). Prob est 88% (mín 1.14) vs implícita 84%. Basak local 6/6 con más de 1.5 (GF16 GC7), Çorum visitante 6/6 (GF15 GC12); ambos 10/11 en total. Contra: Çorum viene de perder 0-5 con Fenerbahçe y puede salir a cerrarse; Basak sin Yusuf Sarı, Operi y Fayzullaev en duda. una casa de apuestas P1 1.5u ($45.000)."
+    },
+    {
+     "partido": "Monza vs Fiorentina",
+     "competencia": "Serie A",
+     "seleccion": "Más de 1.5 goles",
+     "mercado": "Total goles (90 min)",
+     "cuota": 1.19,
+     "resultado_partido": "",
+     "estado": "pendiente",
+     "hora": "14:45",
+     "iso": "2026-11-23T14:45:00-05:00",
+     "notas": "14:45 COT (fin ~16:40), ÚLTIMA pierna. Rango 1.13-1.19 (una casa de apuestas/Novibet 1.19; una casa de apuestas 1.167). OddsSafari (feed una casa de apuestas, no confirmado una casa de apuestas CO) + una casa de apuestas vía ESPN; una casa de apuestas/una casa de apuestas/una casa de apuestas sin cuota verificada (no están en el feed); DK línea principal 3.5. Prob est 89% (mín 1.12) vs implícita 84%. Monza 10/11 con más de 1.5 (4 derrotas seguidas, GC25), Fiorentina 11/11 (0 porterías a cero). Contra: Juric sancionado; Monza sin Maye y Folorunsho; Fiorentina sin Pongracic y Parisi. Total P1 1.42 (1.416; mín 1.28); una casa de apuestas 1.5u; cobertura 0.30u ($9.000) a Menos de 1.5 Monza-Fiorentina @4.60 una casa de apuestas (Interwetten 5.25; vale si h>=3.40) tras ganar Basaksehir-Çorum y antes de 14:45."
+    }
+   ],
+   "argumento": {
+    "texto": "Istanbul Basaksehir vs Çorum FK: Más de 1.5 goles — 12:00 COT (fin ~13:55), primera pierna. Rango 1.14-1.19 (una casa de apuestas/Novibet 1.19 la mejor; una casa de apuestas 1.167). OddsSafari (feed una casa de apuestas, no confirmado una casa de apuestas CO) + una casa de apuestas vía ESPN; una casa de apuestas/una casa de apuestas/una casa de apuestas sin cuota verificada (no están en el feed). Prob est 88% (mín 1.14) vs implícita 84%. Basak local 6/6 con más de 1.5 (GF16 GC7), Çorum visitante 6/6 (GF15 GC12); ambos 10/11 en total. Contra: Çorum viene de perder 0-5 con Fenerbahçe y puede salir a cerrarse; Basak sin Yusuf Sarı, Operi y Fayzullaev en duda. una casa de apuestas P1 1.5u ($45.000). Monza vs Fiorentina: Más de 1.5 goles — 14:45 COT (fin ~16:40), ÚLTIMA pierna. Rango 1.13-1.19 (una casa de apuestas/Novibet 1.19; una casa de apuestas 1.167). OddsSafari (feed una casa de apuestas, no confirmado una casa de apuestas CO) + una casa de apuestas vía ESPN; una casa de apuestas/una casa de apuestas/una casa de apuestas sin cuota verificada (no están en el feed); DK línea principal 3.5. Prob est 89% (mín 1.12) vs implícita 84%. Monza 10/11 con más de 1.5 (4 derrotas seguidas, GC25), Fiorentina 11/11 (0 porterías a cero). Contra: Juric sancionado; Monza sin Maye y Folorunsho; Fiorentina sin Pongracic y Parisi. Total P1 1.42 (1.416; mín 1.28); una casa de apuestas 1.5u; cobertura 0.30u ($9.000) a Menos de 1.5 Monza-Fiorentina @4.60 una casa de apuestas (Interwetten 5.25; vale si h>=3.40) tras ganar Basaksehir-Çorum y antes de 14:45.",
+    "detalle": "",
+    "origen": "bot"
+   }
+  },
+  {
+   "fecha": "2026-11-23",
+   "hora": "15:00",
+   "iso": "2026-11-23T15:00:00-05:00",
+   "parley": "P2",
+   "tipo": "muy_conservador",
+   "tipo_nombre": "muy_conservador",
+   "partido": "Parley muy_conservador (P2) · 2 selecciones",
+   "competencia": "Premier League · Brasileirão Serie A (fecha 36)",
+   "n_selecciones": 2,
+   "cuota": 1.39,
+   "cuota_registrada": true,
+   "cuota_origen": "csv",
+   "resultado": "pendiente",
+   "unidades": null,
+   "selecciones": [
+    {
+     "partido": "Brentford vs Everton",
+     "competencia": "Premier League",
+     "seleccion": "Menos de 4.5 goles",
+     "mercado": "Total goles (90 min)",
+     "cuota": 1.15,
+     "resultado_partido": "",
+     "estado": "pendiente",
+     "hora": "15:00",
+     "iso": "2026-11-23T15:00:00-05:00",
+     "notas": "15:00 COT (fin ~16:55), primera pierna. Rango 1.11-1.15 (una casa de apuestas 1.15 empatada como la mejor; una casa de apuestas 1.143). OddsSafari (feed una casa de apuestas, no confirmado una casa de apuestas CO) + una casa de apuestas vía ESPN; una casa de apuestas/una casa de apuestas/una casa de apuestas sin cuota verificada (no están en el feed). Prob est 92% (mín 1.09) vs implícita 87%. Brentford 10/10 con 4 goles o menos, Everton 10/10; Brentford sin su goleador Igor Thiago (sanción). Contra: Brentford sin Collins ni Hickey en defensa; Everton llega en buena racha. una casa de apuestas P2 1u ($30.000)."
+    },
+    {
+     "partido": "Santos vs Grêmio",
+     "competencia": "Brasileirão Serie A (fecha 36)",
+     "seleccion": "Santos o empate (1X)",
+     "mercado": "Doble oportunidad",
+     "cuota": 1.21,
+     "resultado_partido": "",
+     "estado": "pendiente",
+     "hora": "19:00",
+     "iso": "2026-11-23T19:00:00-05:00",
+     "notas": "19:00 COT (fin ~20:55), ÚLTIMA pierna. Rango 1.17-1.21 (una casa de apuestas 1.21 la mejor; una casa de apuestas 1.167). OddsSafari (feed una casa de apuestas, no confirmado una casa de apuestas CO) + una casa de apuestas vía ESPN; una casa de apuestas/una casa de apuestas/una casa de apuestas sin cuota verificada (no están en el feed). Prob est 85% (mín 1.18; valor estrecho) vs implícita 83%. Grêmio visitante 1-5-11 (1 victoria en 17); Santos local 6-7-4, pelea Libertadores con Neymar y Coutinho; Grêmio sin João Pedro y Enamorado (sanción) ni Nardoni. Contra: Grêmio en zona baja (38 pts) y necesitado; Santos sin Gustavo Henrique, Barreal, Veríssimo y Brazão. Total P2 1.39 (1.3915; mín 1.29); una casa de apuestas 1u; cobertura 0.20u ($6.000) a Grêmio gana @4.60 una casa de apuestas (una casa de apuestas 5.00; vale si h>=4.10) tras ganar Brentford-Everton y antes de 19:00."
+    }
+   ],
+   "argumento": {
+    "texto": "Brentford vs Everton: Menos de 4.5 goles — 15:00 COT (fin ~16:55), primera pierna. Rango 1.11-1.15 (una casa de apuestas 1.15 empatada como la mejor; una casa de apuestas 1.143). OddsSafari (feed una casa de apuestas, no confirmado una casa de apuestas CO) + una casa de apuestas vía ESPN; una casa de apuestas/una casa de apuestas/una casa de apuestas sin cuota verificada (no están en el feed). Prob est 92% (mín 1.09) vs implícita 87%. Brentford 10/10 con 4 goles o menos, Everton 10/10; Brentford sin su goleador Igor Thiago (sanción). Contra: Brentford sin Collins ni Hickey en defensa; Everton llega en buena racha. una casa de apuestas P2 1u ($30.000). Santos vs Grêmio: Santos o empate (1X) — 19:00 COT (fin ~20:55), ÚLTIMA pierna. Rango 1.17-1.21 (una casa de apuestas 1.21 la mejor; una casa de apuestas 1.167). OddsSafari (feed una casa de apuestas, no confirmado una casa de apuestas CO) + una casa de apuestas vía ESPN; una casa de apuestas/una casa de apuestas/una casa de apuestas sin cuota verificada (no están en el feed). Prob est 85% (mín 1.18; valor estrecho) vs implícita 83%. Grêmio visitante 1-5-11 (1 victoria en 17); Santos local 6-7-4, pelea Libertadores con Neymar y Coutinho; Grêmio sin João Pedro y Enamorado (sanción) ni Nardoni. Contra: Grêmio en zona baja (38 pts) y necesitado; Santos sin Gustavo Henrique, Barreal, Veríssimo y Brazão. Total P2 1.39 (1.3915; mín 1.29); una casa de apuestas 1u; cobertura 0.20u ($6.000) a Grêmio gana @4.60 una casa de apuestas (una casa de apuestas 5.00; vale si h>=4.10) tras ganar Brentford-Everton y antes de 19:00.",
+    "detalle": "",
+    "origen": "bot"
+   }
+  },
+  {
+   "fecha": "2026-11-23",
+   "hora": "15:00",
+   "iso": "2026-11-23T15:00:00-05:00",
+   "parley": "P3",
+   "tipo": "muy_conservador",
+   "tipo_nombre": "muy_conservador",
+   "partido": "Parley muy_conservador (P3) · 2 selecciones",
+   "competencia": "LaLiga · Brasileirão Serie A (fecha 36)",
+   "n_selecciones": 2,
+   "cuota": 1.62,
+   "cuota_registrada": true,
+   "cuota_origen": "csv",
+   "resultado": "pendiente",
+   "unidades": null,
+   "selecciones": [
+    {
+     "partido": "Levante vs Elche",
+     "competencia": "LaLiga",
+     "seleccion": "Más de 1.5 goles",
+     "mercado": "Total goles (90 min)",
+     "cuota": 1.22,
+     "resultado_partido": "",
+     "estado": "pendiente",
+     "hora": "15:00",
+     "iso": "2026-11-23T15:00:00-05:00",
+     "notas": "15:00 COT (fin ~16:55), primera pierna. Rango 1.17-1.222 (una casa de apuestas 1.22; una casa de apuestas 1.20). OddsSafari (feed una casa de apuestas, no confirmado una casa de apuestas CO) + una casa de apuestas vía ESPN; una casa de apuestas/una casa de apuestas/una casa de apuestas sin cuota verificada (no están en el feed). Prob est 84% (mín 1.19; valor estrecho) vs implícita 82%. Levante local 5/5 con más de 1.5 (GF13 GC12), Elche visitante 5/6; Levante con plantel completo. Contra: derbi entre dos equipos en descenso; Elche 0 goles en sus últimos 2 y Levante 0-0 en Vigo; en total 9/12 cada uno. una casa de apuestas P3 0.5u ($15.000)."
+    },
+    {
+     "partido": "Botafogo vs São Paulo",
+     "competencia": "Brasileirão Serie A (fecha 36)",
+     "seleccion": "Menos de 3.5 goles",
+     "mercado": "Total goles (90 min)",
+     "cuota": 1.33,
+     "resultado_partido": "",
+     "estado": "pendiente",
+     "hora": "18:00",
+     "iso": "2026-11-23T18:00:00-05:00",
+     "notas": "18:00 COT (fin ~19:55), ÚLTIMA pierna. Rango 1.33-1.35 (una casa de apuestas 1.33; una casa de apuestas 1.333). OddsSafari (feed una casa de apuestas, no confirmado una casa de apuestas CO) + una casa de apuestas vía ESPN; una casa de apuestas/una casa de apuestas/una casa de apuestas sin cuota verificada (no están en el feed). Prob est 78% (mín 1.28) vs implícita 75%. São Paulo 31/35 con menos de 3.5 (39 GF en 35); Botafogo 24/35; São Paulo con 6 bajas (Nicolas, Buta, D. Duarte, Marcos Antônio, Tolói, Sabino) y sin Artur. Contra: Botafogo encajó 57 en 35 y perdió 0-4 con Corinthians; Ziyech y Danilo vuelven. Total P3 1.62 (1.6226; mín 1.52); una casa de apuestas 0.5u; cobertura 0.15u ($4.500) a Más de 3.5 Botafogo-São Paulo @3.25 una casa de apuestas (una casa de apuestas 3.40; vale si h>=3.20; margen justo) tras ganar Levante-Elche y antes de 18:00."
+    }
+   ],
+   "argumento": {
+    "texto": "Levante vs Elche: Más de 1.5 goles — 15:00 COT (fin ~16:55), primera pierna. Rango 1.17-1.222 (una casa de apuestas 1.22; una casa de apuestas 1.20). OddsSafari (feed una casa de apuestas, no confirmado una casa de apuestas CO) + una casa de apuestas vía ESPN; una casa de apuestas/una casa de apuestas/una casa de apuestas sin cuota verificada (no están en el feed). Prob est 84% (mín 1.19; valor estrecho) vs implícita 82%. Levante local 5/5 con más de 1.5 (GF13 GC12), Elche visitante 5/6; Levante con plantel completo. Contra: derbi entre dos equipos en descenso; Elche 0 goles en sus últimos 2 y Levante 0-0 en Vigo; en total 9/12 cada uno. una casa de apuestas P3 0.5u ($15.000). Botafogo vs São Paulo: Menos de 3.5 goles — 18:00 COT (fin ~19:55), ÚLTIMA pierna. Rango 1.33-1.35 (una casa de apuestas 1.33; una casa de apuestas 1.333). OddsSafari (feed una casa de apuestas, no confirmado una casa de apuestas CO) + una casa de apuestas vía ESPN; una casa de apuestas/una casa de apuestas/una casa de apuestas sin cuota verificada (no están en el feed). Prob est 78% (mín 1.28) vs implícita 75%. São Paulo 31/35 con menos de 3.5 (39 GF en 35); Botafogo 24/35; São Paulo con 6 bajas (Nicolas, Buta, D. Duarte, Marcos Antônio, Tolói, Sabino) y sin Artur. Contra: Botafogo encajó 57 en 35 y perdió 0-4 con Corinthians; Ziyech y Danilo vuelven. Total P3 1.62 (1.6226; mín 1.52); una casa de apuestas 0.5u; cobertura 0.15u ($4.500) a Más de 3.5 Botafogo-São Paulo @3.25 una casa de apuestas (una casa de apuestas 3.40; vale si h>=3.20; margen justo) tras ganar Levante-Elche y antes de 18:00.",
     "detalle": "",
     "origen": "bot"
    }

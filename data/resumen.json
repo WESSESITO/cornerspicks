@@ -1,23 +1,23 @@
 {
- "generado": "2026-11-22 06:03",
- "generado_iso": "2026-11-22T06:03:00-05:00",
+ "generado": "2026-11-23 06:33",
+ "generado_iso": "2026-11-23T06:33:00-05:00",
  "bots": [
   {
    "bot": "over_corners",
    "nombre": "Picksters Over Córners",
    "mercado": "Más de 9,5 córners totales en el partido",
    "resumen": {
-    "resueltas": 230,
+    "resueltas": 231,
     "aciertos": 142,
-    "errores": 88,
-    "pct": 61.74,
-    "unidades": -2.8,
-    "roi": -1.22,
+    "errores": 89,
+    "pct": 61.47,
+    "unidades": -3.8,
+    "roi": -1.65,
     "cuota_media": 1.6,
-    "total": 231,
-    "pendientes": 0,
+    "total": 235,
+    "pendientes": 3,
     "otros": 1,
-    "con_cuota": 230,
+    "con_cuota": 231,
     "sin_cuota": 0,
     "anulados": 1
    },
@@ -391,27 +391,37 @@
      "acum_aciertos": 142,
      "acum_pct": 61.74,
      "acum_unidades": -2.8
+    },
+    {
+     "fecha": "2026-11-22",
+     "dia_picks": 1,
+     "dia_aciertos": 0,
+     "dia_unidades": -1.0,
+     "acum_resueltas": 231,
+     "acum_aciertos": 142,
+     "acum_pct": 61.47,
+     "acum_unidades": -3.8
     }
    ],
    "desde": "2026-10-07",
-   "hasta": "2026-11-21"
+   "hasta": "2026-11-22"
   },
   {
    "bot": "parley_picks",
    "nombre": "Parley Picks",
    "mercado": "Parley diario de fútbol (3 a 4 selecciones): resultado, ambos marcan, doble oportunidad o total de goles",
    "resumen": {
-    "resueltas": 39,
-    "aciertos": 25,
+    "resueltas": 42,
+    "aciertos": 28,
     "errores": 14,
-    "pct": 64.1,
-    "unidades": 6.8,
-    "roi": 17.44,
-    "cuota_media": 2.0,
-    "total": 42,
+    "pct": 66.67,
+    "unidades": 5.76,
+    "roi": 13.71,
+    "cuota_media": 1.95,
+    "total": 45,
     "pendientes": 3,
     "otros": 0,
-    "con_cuota": 39,
+    "con_cuota": 42,
     "sin_cuota": 0
    },
    "serie": [
@@ -589,11 +599,11 @@
      "fecha": "2026-11-16",
      "dia_picks": 1,
      "dia_aciertos": 0,
-     "dia_unidades": -1.0,
+     "dia_unidades": -1.5,
      "acum_resueltas": 35,
      "acum_aciertos": 22,
      "acum_pct": 62.86,
-     "acum_unidades": 5.82
+     "acum_unidades": 5.32
     },
     {
      "fecha": "2026-11-18",
@@ -603,7 +613,7 @@
      "acum_resueltas": 36,
      "acum_aciertos": 23,
      "acum_pct": 63.89,
-     "acum_unidades": 6.77
+     "acum_unidades": 6.27
     },
     {
      "fecha": "2026-11-20",
@@ -613,21 +623,31 @@
      "acum_resueltas": 37,
      "acum_aciertos": 24,
      "acum_pct": 64.86,
-     "acum_unidades": 7.28
+     "acum_unidades": 6.78
     },
     {
      "fecha": "2026-11-21",
      "dia_picks": 2,
      "dia_aciertos": 1,
-     "dia_unidades": -0.48,
+     "dia_unidades": -2.13,
      "acum_resueltas": 39,
      "acum_aciertos": 25,
      "acum_pct": 64.1,
-     "acum_unidades": 6.8
+     "acum_unidades": 4.65
+    },
+    {
+     "fecha": "2026-11-22",
+     "dia_picks": 3,
+     "dia_aciertos": 3,
+     "dia_unidades": 1.11,
+     "acum_resueltas": 42,
+     "acum_aciertos": 28,
+     "acum_pct": 66.67,
+     "acum_unidades": 5.76
     }
    ],
    "desde": "2026-10-27",
-   "hasta": "2026-11-21"
+   "hasta": "2026-11-22"
   }
  ]
 }
