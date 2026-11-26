@@ -2,8 +2,8 @@
  "bot": "over_corners",
  "nombre": "Picksters Over Córners",
  "mercado": "Más de 9,5 córners totales en el partido",
- "generado": "2026-11-23 06:33",
- "generado_iso": "2026-11-23T06:33:00-05:00",
+ "generado": "2026-11-26 06:10",
+ "generado_iso": "2026-11-26T06:10:00-05:00",
  "fuente_csv": "site-data/over_corners.csv",
  "breakeven": 62.5,
  "vigilancia": [
@@ -11,34 +11,34 @@
   "Liga Argentina"
  ],
  "resumen": {
-  "resueltas": 231,
-  "aciertos": 142,
-  "errores": 89,
-  "pct": 61.47,
+  "resueltas": 234,
+  "aciertos": 144,
+  "errores": 90,
+  "pct": 61.54,
   "unidades": -3.8,
-  "roi": -1.65,
+  "roi": -1.62,
   "cuota_media": 1.6,
   "total": 235,
-  "pendientes": 3,
+  "pendientes": 0,
   "otros": 1,
-  "con_cuota": 231,
+  "con_cuota": 234,
   "sin_cuota": 0,
   "anulados": 1
  },
  "por_liga": [
   {
    "grupo": "Brasileirão",
-   "resueltas": 61,
-   "aciertos": 41,
-   "errores": 20,
-   "pct": 67.21,
+   "resueltas": 64,
+   "aciertos": 43,
+   "errores": 21,
+   "pct": 67.19,
    "unidades": 4.6,
-   "roi": 7.54,
+   "roi": 7.19,
    "cuota_media": 1.6,
    "total": 64,
-   "pendientes": 3,
+   "pendientes": 0,
    "otros": 0,
-   "con_cuota": 61,
+   "con_cuota": 64,
    "sin_cuota": 0,
    "vigilancia": false
   },
@@ -221,17 +221,17 @@
   },
   {
    "grupo": "no",
-   "resueltas": 136,
-   "aciertos": 78,
-   "errores": 58,
-   "pct": 57.35,
+   "resueltas": 139,
+   "aciertos": 80,
+   "errores": 59,
+   "pct": 57.55,
    "unidades": -11.3,
-   "roi": -8.31,
+   "roi": -8.13,
    "cuota_media": 1.6,
    "total": 139,
-   "pendientes": 3,
+   "pendientes": 0,
    "otros": 0,
-   "con_cuota": 136,
+   "con_cuota": 139,
    "sin_cuota": 0
   },
   {
@@ -630,13 +630,19 @@
    "acum_aciertos": 142,
    "acum_pct": 61.47,
    "acum_unidades": -3.8
+  },
+  {
+   "fecha": "2026-11-23",
+   "dia_picks": 3,
+   "dia_aciertos": 2,
+   "dia_unidades": 0.0,
+   "acum_resueltas": 234,
+   "acum_aciertos": 144,
+   "acum_pct": 61.54,
+   "acum_unidades": -3.8
   }
  ],
- "pendientes_lista": [
-  "Internacional vs Vitória",
-  "Botafogo vs São Paulo",
-  "Santos vs Grêmio"
- ],
+ "pendientes_lista": [],
  "avisos": [],
  "picks": [
   {
@@ -5055,16 +5061,16 @@
    "competencia": "Brasileirão",
    "promedio": "10.33-11.55",
    "linea": "Más de 9.5 corners",
-   "corners": "",
-   "corners_total": null,
-   "resultado": "pendiente",
+   "corners": "16 (11-5)",
+   "corners_total": 16,
+   "resultado": "acierto",
    "cuota": 1.5,
    "cuota_estimada": true,
-   "unidades": null,
+   "unidades": 0.5,
    "favorito_claro": "no",
    "vigilancia": false,
    "resumen": "Promedio combinado por fuente: ESPN (últimos 10; Internacional 5,9 a favor y 6,1 en contra, Vitória 4,9 y 6,2) 11,55 y TipData/APWin (temporada; Internacional 10,83, Vitória 9,83 totales) 10,33, así que el piso es 10,33. Pasa el corte general (≥ 10) en lunes; rango ajustado, sin cruzar 10. Internacional es favorito moderado (57,8 % APWin), sin ser un favorito muy claro. Corner 0-10': 100 % (FootyStats: Internacional y Vitória con corner en 0-9:59 en el 100 % de sus partidos 2026). ⚡ Corner 0-10' alto.",
-   "notas": "Rango 10,33 (TipData/APWin) a 11,55 (ESPN L10). Lunes: piso ≥ 10. se usa 1.50 estimada. Stake sugerido: 0,5 u (piso < 11,0). Favorito muy claro: no (ESPN/una casa de apuestas Internacional -145; APWin 57,8 %). Corner 0-10': 100 % (FootyStats, Internacional 100 % y Vitória 100 % en 2026). ⚡ Corner 0-10' alto"
+   "notas": "Rango 10,33 (TipData/APWin) a 11,55 (ESPN L10). Lunes: piso ≥ 10. se usa 1.50 estimada. Stake sugerido: 0,5 u (piso < 11,0). Favorito muy claro: no (ESPN/una casa de apuestas Internacional -145; APWin 57,8 %). Corner 0-10': 100 % (FootyStats, Internacional 100 % y Vitória 100 % en 2026). ⚡ Corner 0-10' alto | Cerrado: final 2-5; corners 11-5=16 según Betora/Football Fuss."
   },
   {
    "fecha": "2026-11-23",
@@ -5074,16 +5080,16 @@
    "competencia": "Brasileirão",
    "promedio": "10.94-11.55",
    "linea": "Más de 9.5 corners",
-   "corners": "",
-   "corners_total": null,
-   "resultado": "pendiente",
+   "corners": "9 (6-3)",
+   "corners_total": 9,
+   "resultado": "error",
    "cuota": 1.5,
    "cuota_estimada": true,
-   "unidades": null,
+   "unidades": -1.0,
    "favorito_claro": "no",
    "vigilancia": false,
    "resumen": "Promedio combinado por fuente: ESPN (últimos 10; Botafogo 5,1 a favor y 5,3 en contra, São Paulo 7,2 y 5,5) 11,55 y APWin (temporada; Botafogo 10,09, São Paulo 11,78 totales) 10,94, así que el piso es 10,94. São Paulo viene con sus últimos 4 partidos de más de 9,5 corners. Pasa el corte general (≥ 10) con margen y no hay favorito claro. Corner 0-10': sin dato fiable.",
-   "notas": "Rango 10,94 (APWin) a 11,55 (ESPN L10). Lunes: piso ≥ 10. se usa 1.50 estimada. Stake sugerido: 0,5 u (piso < 11,0). Favorito muy claro: no (una casa de apuestas Botafogo +125, São Paulo +215). Corner 0-10': sin dato (FootyStats solo da dato ambiguo de Botafogo y nada fiable de São Paulo)."
+   "notas": "Rango 10,94 (APWin) a 11,55 (ESPN L10). Lunes: piso ≥ 10. se usa 1.50 estimada. Stake sugerido: 0,5 u (piso < 11,0). Favorito muy claro: no (una casa de apuestas Botafogo +125, São Paulo +215). Corner 0-10': sin dato (FootyStats solo da dato ambiguo de Botafogo y nada fiable de São Paulo). | Cerrado: final 1-1; corners 6-3=9 según Scoremondo/APWin."
   },
   {
    "fecha": "2026-11-23",
@@ -5093,16 +5099,16 @@
    "competencia": "Brasileirão",
    "promedio": "10.33-11.90",
    "linea": "Más de 9.5 corners",
-   "corners": "",
-   "corners_total": null,
-   "resultado": "pendiente",
+   "corners": "11 (9-2)",
+   "corners_total": 11,
+   "resultado": "acierto",
    "cuota": 1.5,
    "cuota_estimada": true,
-   "unidades": null,
+   "unidades": 0.5,
    "favorito_claro": "no",
    "vigilancia": false,
    "resumen": "Promedio combinado por fuente: ESPN (últimos 10; Santos 5,4 a favor y 6,6 en contra, Grêmio 5,3 y 6,5) 11,90 y TipData (temporada; Santos 10,66, Grêmio 10,00 totales) 10,33, así que el piso es 10,33. La media de la liga es 10,56. Pasa el corte general (≥ 10) en lunes por poco margen; Santos es ligero favorito, sin ser muy claro. Corner 0-10': sin dato fiable.",
-   "notas": "Rango 10,33 (TipData) a 11,90 (ESPN L10). Lunes: piso ≥ 10. se usa 1.50 estimada. Stake sugerido: 0,5 u (piso < 11,0). Favorito muy claro: no (una casa de apuestas Santos -155). Corner 0-10': sin dato (solo Grêmio parcial, 70 % últimos 10; Santos sin dato)."
+   "notas": "Rango 10,33 (TipData) a 11,90 (ESPN L10). Lunes: piso ≥ 10. se usa 1.50 estimada. Stake sugerido: 0,5 u (piso < 11,0). Favorito muy claro: no (una casa de apuestas Santos -155). Corner 0-10': sin dato (solo Grêmio parcial, 70 % últimos 10; Santos sin dato). | Cerrado: final 0-2; corners 9-2=11 según Papo de Bola."
   }
  ]
 }
