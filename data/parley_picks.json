@@ -2,37 +2,37 @@
  "bot": "parley_picks",
  "nombre": "Parley Picks",
  "mercado": "Parley diario de fútbol (3 a 4 selecciones): resultado, ambos marcan, doble oportunidad o total de goles",
- "generado": "2026-11-29 16:09",
- "generado_iso": "2026-11-29T16:09:00-05:00",
+ "generado": "2026-11-30 06:09",
+ "generado_iso": "2026-11-30T06:09:00-05:00",
  "fuente_csv": "site-data/parley_picks.csv",
  "fuente_drive": "site-data/parley_picks_drive.csv",
  "resumen": {
-  "resueltas": 58,
-  "aciertos": 37,
-  "errores": 21,
-  "pct": 63.79,
-  "unidades": 3.77,
-  "roi": 6.5,
-  "cuota_media": 1.84,
-  "total": 62,
+  "resueltas": 62,
+  "aciertos": 39,
+  "errores": 23,
+  "pct": 62.9,
+  "unidades": 2.98,
+  "roi": 4.81,
+  "cuota_media": 1.83,
+  "total": 66,
   "pendientes": 4,
   "otros": 0,
-  "con_cuota": 58,
+  "con_cuota": 62,
   "sin_cuota": 0
  },
  "resumen_selecciones": {
-  "resueltas": 127,
-  "aciertos": 104,
-  "errores": 23,
-  "pct": 81.89,
+  "resueltas": 135,
+  "aciertos": 110,
+  "errores": 25,
+  "pct": 81.48,
   "unidades": 0.0,
   "roi": null,
   "cuota_media": 1.31,
-  "total": 137,
+  "total": 145,
   "pendientes": 8,
   "otros": 2,
   "con_cuota": 0,
-  "sin_cuota": 127
+  "sin_cuota": 135
  },
  "por_tipo": [
   {
@@ -98,6 +98,21 @@
    "sin_cuota": 38
   },
   {
+   "grupo": "Total goles (90 min)",
+   "resueltas": 29,
+   "aciertos": 22,
+   "errores": 7,
+   "pct": 75.86,
+   "unidades": 0.0,
+   "roi": null,
+   "cuota_media": 1.25,
+   "total": 34,
+   "pendientes": 5,
+   "otros": 0,
+   "con_cuota": 0,
+   "sin_cuota": 29
+  },
+  {
    "grupo": "Total goles",
    "resueltas": 28,
    "aciertos": 26,
@@ -111,21 +126,6 @@
    "otros": 0,
    "con_cuota": 0,
    "sin_cuota": 28
-  },
-  {
-   "grupo": "Total goles (90 min)",
-   "resueltas": 23,
-   "aciertos": 17,
-   "errores": 6,
-   "pct": 73.91,
-   "unidades": 0.0,
-   "roi": null,
-   "cuota_media": 1.24,
-   "total": 29,
-   "pendientes": 6,
-   "otros": 0,
-   "con_cuota": 0,
-   "sin_cuota": 23
   },
   {
    "grupo": "Doble oportunidad",
@@ -233,6 +233,21 @@
    "sin_cuota": 1
   },
   {
+   "grupo": "Hándicap asiático +1.25 (90 min)",
+   "resueltas": 1,
+   "aciertos": 0,
+   "errores": 1,
+   "pct": 0.0,
+   "unidades": 0.0,
+   "roi": null,
+   "cuota_media": 1.4,
+   "total": 1,
+   "pendientes": 0,
+   "otros": 0,
+   "con_cuota": 0,
+   "sin_cuota": 1
+  },
+  {
    "grupo": "Hándicap asiático +1.5",
    "resueltas": 1,
    "aciertos": 0,
@@ -248,6 +263,51 @@
    "sin_cuota": 1
   },
   {
+   "grupo": "Hándicap asiático +1.5 (90 min)",
+   "resueltas": 1,
+   "aciertos": 1,
+   "errores": 0,
+   "pct": 100.0,
+   "unidades": 0.0,
+   "roi": null,
+   "cuota_media": 1.3,
+   "total": 2,
+   "pendientes": 1,
+   "otros": 0,
+   "con_cuota": 0,
+   "sin_cuota": 1
+  },
+  {
+   "grupo": "Doble oportunidad (90 min)",
+   "resueltas": 0,
+   "aciertos": 0,
+   "errores": 0,
+   "pct": null,
+   "unidades": 0.0,
+   "roi": null,
+   "cuota_media": null,
+   "total": 1,
+   "pendientes": 1,
+   "otros": 0,
+   "con_cuota": 0,
+   "sin_cuota": 0
+  },
+  {
+   "grupo": "Hándicap asiático +0.25 (90 min)",
+   "resueltas": 0,
+   "aciertos": 0,
+   "errores": 0,
+   "pct": null,
+   "unidades": 0.0,
+   "roi": null,
+   "cuota_media": null,
+   "total": 1,
+   "pendientes": 1,
+   "otros": 0,
+   "con_cuota": 0,
+   "sin_cuota": 0
+  },
+  {
    "grupo": "Hándicap asiático +1 (90 min)",
    "resueltas": 0,
    "aciertos": 0,
@@ -259,36 +319,6 @@
    "total": 1,
    "pendientes": 0,
    "otros": 1,
-   "con_cuota": 0,
-   "sin_cuota": 0
-  },
-  {
-   "grupo": "Hándicap asiático +1.25 (90 min)",
-   "resueltas": 0,
-   "aciertos": 0,
-   "errores": 0,
-   "pct": null,
-   "unidades": 0.0,
-   "roi": null,
-   "cuota_media": null,
-   "total": 1,
-   "pendientes": 1,
-   "otros": 0,
-   "con_cuota": 0,
-   "sin_cuota": 0
-  },
-  {
-   "grupo": "Hándicap asiático +1.5 (90 min)",
-   "resueltas": 0,
-   "aciertos": 0,
-   "errores": 0,
-   "pct": null,
-   "unidades": 0.0,
-   "roi": null,
-   "cuota_media": null,
-   "total": 1,
-   "pendientes": 1,
-   "otros": 0,
    "con_cuota": 0,
    "sin_cuota": 0
   },
@@ -588,6 +618,16 @@
    "acum_aciertos": 37,
    "acum_pct": 63.79,
    "acum_unidades": 3.77
+  },
+  {
+   "fecha": "2026-11-29",
+   "dia_picks": 4,
+   "dia_aciertos": 2,
+   "dia_unidades": -0.79,
+   "acum_resueltas": 62,
+   "acum_aciertos": 39,
+   "acum_pct": 62.9,
+   "acum_unidades": 2.98
   }
  ],
  "pendientes_lista": [
@@ -3497,8 +3537,8 @@
    "cuota": 1.82,
    "cuota_registrada": true,
    "cuota_origen": "csv",
-   "resultado": "pendiente",
-   "unidades": null,
+   "resultado": "error",
+   "unidades": -1.0,
    "selecciones": [
     {
      "partido": "Crystal Palace vs Hull City",
@@ -3506,8 +3546,8 @@
      "seleccion": "Hull +1.5",
      "mercado": "Hándicap asiático +1.5 (90 min)",
      "cuota": 1.3,
-     "resultado_partido": "",
-     "estado": "pendiente",
+     "resultado_partido": "2-3",
+     "estado": "acierto",
      "hora": "09:05",
      "iso": "2026-11-29T09:05:00-05:00",
      "notas": "09:05 COT (fin ~11:00), primera pata. una casa de apuestas 1.30 (Novibet 1.31, Interwetten 1.30); una casa de apuestas/una casa de apuestas/una casa de apuestas/una casa de apuestas sin cuota AH verificada. Gana si Hull gana, empata o pierde por 1; pierde si Palace gana por 2+ (sin devolución). Prob est 79% (mín 1.27) vs implícita 76.9%. Hull fuera 1-1-3 con las 3 derrotas por 1 gol; Palace colista 2-1-8 (casa 1-0-4, solo 1 victoria por 2+ en 11) y sin Mateta, Pino (susp.) ni Sarr (les.), jugó el jueves en Europa. Contra: Palace ganó entre semana con Frank y el mercado lo da favorito (49%); Hull sin Morita, Iroegbunam, Gelhardt. Fuentes: OddsSafari (cuotas por casa), ESPN (forma local/visitante), modelo Poisson mercado+forma, Sports Mole, cpfc.co.uk, premierleague.com. una casa de apuestas P1H 0.5u ($15.000) por cuotas AH no verificadas en sus casas. Alternativa si no hay +1.5: +1.25 (~1.375 una casa de apuestas)."
@@ -3518,8 +3558,8 @@
      "seleccion": "Concepción +1.25",
      "mercado": "Hándicap asiático +1.25 (90 min)",
      "cuota": 1.4,
-     "resultado_partido": "",
-     "estado": "pendiente",
+     "resultado_partido": "1-5",
+     "estado": "error",
      "hora": "16:00",
      "iso": "2026-11-29T16:00:00-05:00",
      "notas": "16:00 COT (fin ~17:55), ÚLTIMA pata. una casa de apuestas 1.40 (Novibet 1.40, una casa de apuestas 1.39); una casa de apuestas/una casa de apuestas/una casa de apuestas/una casa de apuestas sin cuota AH verificada. Gana si Concepción gana o empata; media ganada si la U gana por 1 (cuenta 1.20 en el parley); pierde si la U gana por 2+. Prob est 55% gana / 24% media / 21% pierde; mín 1.31. La U (2.ª, necesita ganar para Libertadores directa) sin Eduardo Vargas (14 goles), Lichnovsky, Morales y Poblete; fuera 6-3-5 y solo 2 de 14 victorias por 2+. Concepción 8.º (a 1 pt de Sudamericana), casa 6-4-4, sin Grillo ni Riquelme (susp.). Contra: la U llega con 4 triunfos en 5 y Concepción marca poco. Alternativas: +1.5 ~1.33 / +1 ~1.50. Combinada 1.30x1.40=1.82; mín 1.66. Cobertura: U. de Chile -1, una casa de apuestas 2.50 (Novibet 2.60; una casa de apuestas sin verificar), vale si h>=2.35, H=0.25u ($8.000) solo si Hull +1.5 ganó, antes de 16:00 COT. Netos con cobertura: Concepción no pierde +0.16u; U por 1 +0.28u; U por 2+ -0.125u."
@@ -3544,8 +3584,8 @@
    "cuota": 1.79,
    "cuota_registrada": true,
    "cuota_origen": "csv",
-   "resultado": "pendiente",
-   "unidades": null,
+   "resultado": "error",
+   "unidades": -1.0,
    "selecciones": [
     {
      "partido": "Sunderland vs Tottenham Hotspur",
@@ -3553,8 +3593,8 @@
      "seleccion": "Menos de 3.5 goles",
      "mercado": "Total goles (90 min)",
      "cuota": 1.31,
-     "resultado_partido": "",
-     "estado": "pendiente",
+     "resultado_partido": "0-2",
+     "estado": "acierto",
      "hora": "09:05",
      "iso": "2026-11-29T09:05:00-05:00",
      "notas": "09:05 COT (fin ~11:00), primera pierna. una casa de apuestas 1.31 (888 1.333, una casa de apuestas 1.32, una casa de apuestas 1.30). Prob est 83% (mín 1.20) vs implícita 76.3%; modelo 81%. Sunderland 9/11 con 3 o menos (casa 5/5, ninguno con más de 2 goles; 8 GF en 11, el peor ataque), Spurs 9/11 (fuera 5/5, 3 GF en 5). Sunderland sin Brobbey, Xhaka, Ballard, Diarra; Spurs sin Savio, Tel, Mudryk, Simons. Contra: errores defensivos de Sunderland y Spurs con 4 victorias en 5. Fuentes: OddsSafari (cuotas por casa), ESPN (forma local/visitante), modelo Poisson mercado+forma, Sports Mole, ESPN, tottenhamhotspur.com. una casa de apuestas P1 1.5u ($45.000)."
@@ -3565,8 +3605,8 @@
      "seleccion": "Menos de 3.5 goles",
      "mercado": "Total goles (90 min)",
      "cuota": 1.37,
-     "resultado_partido": "",
-     "estado": "pendiente",
+     "resultado_partido": "4-1",
+     "estado": "error",
      "hora": "13:00",
      "iso": "2026-11-29T13:00:00-05:00",
      "notas": "13:00 COT (fin ~14:55), ÚLTIMA pierna. una casa de apuestas 1.37 (888 1.40, una casa de apuestas 1.378, una casa de apuestas 1.364). Prob est 82% (mín 1.22) vs implícita 73.0%; modelo 78%. Gil en casa 6/6 con 3 o menos (GF4 GC3) y 10/11 total; Estoril 5 GF en 10 (último), sin Xeka, Ricard Sánchez, Amissah (susp.), Salazar y Fabrício (LCA). Contra: debut de João Gião (efecto técnico nuevo) y Estoril recibe mucho (GC19). Combinada 1.31x1.37=1.79; mín 1.46. Cobertura: Más de 3.5 Gil-Estoril una casa de apuestas 3.05 (una casa de apuestas 3.00), h mín 1.95, H=0.55u ($17.000) solo si Sunderland-Spurs dio el Menos de 3.5, antes de 13:00 COT. Netos: gana +0.64u; falla la última -0.37u."
@@ -3591,8 +3631,8 @@
    "cuota": 1.6,
    "cuota_registrada": true,
    "cuota_origen": "csv",
-   "resultado": "pendiente",
-   "unidades": null,
+   "resultado": "acierto",
+   "unidades": 0.6,
    "selecciones": [
     {
      "partido": "Lyon vs AS Monaco",
@@ -3600,8 +3640,8 @@
      "seleccion": "Menos de 4.5 goles",
      "mercado": "Total goles (90 min)",
      "cuota": 1.18,
-     "resultado_partido": "",
-     "estado": "pendiente",
+     "resultado_partido": "1-3",
+     "estado": "acierto",
      "hora": "14:45",
      "iso": "2026-11-29T14:45:00-05:00",
      "notas": "14:45 COT (fin ~16:40). una casa de apuestas 1.18 (una casa de apuestas/una casa de apuestas/Novibet 1.17, una casa de apuestas 1.167). Prob est 89% (mín 1.12) vs implícita 84.7%; modelo 87%. Lyon 11/11 con 4 o menos y Monaco 11/11; Lyon sin Morton, Sulc, Bidstrup, Duranville, Mata; Monaco sin Golovin, Fati, Brunner, Salisu y Coulibaly (susp.). Contra: Lyon en casa marca (GF12 en 5). Fuentes: OddsSafari (cuotas por casa), ESPN (forma local/visitante), modelo Poisson mercado+forma, Kick Football, AS Monaco, Ouest-France. una casa de apuestas P2 1u ($30.000). Sin cobertura: se solapa con Cerro-Guaraní (15:30)."
@@ -3612,8 +3652,8 @@
      "seleccion": "Menos de 3.5 goles",
      "mercado": "Total goles (90 min)",
      "cuota": 1.36,
-     "resultado_partido": "",
-     "estado": "pendiente",
+     "resultado_partido": "0-2",
+     "estado": "acierto",
      "hora": "15:30",
      "iso": "2026-11-29T15:30:00-05:00",
      "notas": "15:30 COT (fin ~17:25). una casa de apuestas 1.36 (888/WH/una casa de apuestas 1.364, una casa de apuestas 1.333). Prob est 79% (mín 1.27) vs implícita 73.5%; modelo 78%. Cerro en casa 20/21 con 3 o menos (GC16 en 21), Guaraní fuera 16/21 y 17 vallas invictas en 42. Guaraní plantel completo. Contra: Cerro (7.º) necesita ganar por una mínima chance de Libertadores y puede abrirse al final. Combinada 1.18x1.36=1.60; mín 1.42. Fuentes: OddsSafari (cuotas por casa), ESPN (forma local/visitante), modelo Poisson mercado+forma, ABC Color, Tanteador, clubcerro.com."
@@ -3638,8 +3678,8 @@
    "cuota": 1.61,
    "cuota_registrada": true,
    "cuota_origen": "csv",
-   "resultado": "pendiente",
-   "unidades": null,
+   "resultado": "acierto",
+   "unidades": 0.61,
    "selecciones": [
     {
      "partido": "Celta de Vigo vs Villarreal",
@@ -3647,8 +3687,8 @@
      "seleccion": "Menos de 4.5 goles",
      "mercado": "Total goles (90 min)",
      "cuota": 1.17,
-     "resultado_partido": "",
-     "estado": "pendiente",
+     "resultado_partido": "1-2",
+     "estado": "acierto",
      "hora": "12:30",
      "iso": "2026-11-29T12:30:00-05:00",
      "notas": "12:30 COT (fin ~14:25), primera pierna. una casa de apuestas 1.17 (Novibet 1.17, una casa de apuestas 1.167). Prob est 88% (mín 1.14) vs implícita 85.5%; modelo 86%. Celta 12/13 con 4 o menos (6 CS), Villarreal 11/13. Celta sin Faye, Román, Hugo González, Yoel Lago (susp.); Villarreal sin Diatta, Akhomach, Saliba y Pau Navarro (susp.). Contra: Villarreal fuera concede (GC11 en 7) y vuelve Gerard Moreno. Fuentes: OddsSafari (cuotas por casa), ESPN (forma local/visitante), modelo Poisson mercado+forma, rccelta.es, Marca, Mundo Deportivo. una casa de apuestas P3 0.5u ($15.000) por valor estrecho."
@@ -3659,8 +3699,8 @@
      "seleccion": "Menos de 3.5 goles",
      "mercado": "Total goles (90 min)",
      "cuota": 1.38,
-     "resultado_partido": "",
-     "estado": "pendiente",
+     "resultado_partido": "3-0",
+     "estado": "acierto",
      "hora": "14:45",
      "iso": "2026-11-29T14:45:00-05:00",
      "notas": "14:45 COT (fin ~16:40), ÚLTIMA pierna. una casa de apuestas 1.38 (una casa de apuestas/888 1.40, una casa de apuestas 1.364). Prob est 76% (mín 1.32) vs implícita 72.5%; modelo 74%. Como en casa 5/5 con 3 o menos (GF7 GC1), Juve 9/12 total; Juve sin Yildiz, Thuram, Locatelli, N. González; Como sin Rodríguez y Kean; ambos jugaron Europa el jueves. Contra: Como fuera/visitas grandes abren partidos (Juve fuera GF8 GC8 en 6). Combinada 1.17x1.38=1.61; mín 1.50. Cobertura NO recomendada: con S=0.5u, Más de 3.5 una casa de apuestas 2.95 (una casa de apuestas 3.20) -> H=0.20u dejaría solo +0.11u si gana. Fuentes: OddsSafari (cuotas por casa), ESPN (forma local/visitante), modelo Poisson mercado+forma, Gazzetta, Fantacalcio, Calciomercato."
@@ -3668,6 +3708,194 @@
    ],
    "argumento": {
     "texto": "Celta de Vigo vs Villarreal: Menos de 4.5 goles — 12:30 COT (fin ~14:25), primera pierna. una casa de apuestas 1.17 (Novibet 1.17, una casa de apuestas 1.167). Prob est 88% (mín 1.14) vs implícita 85.5%; modelo 86%. Celta 12/13 con 4 o menos (6 CS), Villarreal 11/13. Celta sin Faye, Román, Hugo González, Yoel Lago (susp.); Villarreal sin Diatta, Akhomach, Saliba y Pau Navarro (susp.). Contra: Villarreal fuera concede (GC11 en 7) y vuelve Gerard Moreno. Fuentes: OddsSafari (cuotas por casa), ESPN (forma local/visitante), modelo Poisson mercado+forma, rccelta.es, Marca, Mundo Deportivo. una casa de apuestas P3 0.5u ($15.000) por valor estrecho. Como vs Juventus: Menos de 3.5 goles — 14:45 COT (fin ~16:40), ÚLTIMA pierna. una casa de apuestas 1.38 (una casa de apuestas/888 1.40, una casa de apuestas 1.364). Prob est 76% (mín 1.32) vs implícita 72.5%; modelo 74%. Como en casa 5/5 con 3 o menos (GF7 GC1), Juve 9/12 total; Juve sin Yildiz, Thuram, Locatelli, N. González; Como sin Rodríguez y Kean; ambos jugaron Europa el jueves. Contra: Como fuera/visitas grandes abren partidos (Juve fuera GF8 GC8 en 6). Combinada 1.17x1.38=1.61; mín 1.50. Cobertura NO recomendada: con S=0.5u, Más de 3.5 una casa de apuestas 2.95 (una casa de apuestas 3.20) -> H=0.20u dejaría solo +0.11u si gana. Fuentes: OddsSafari (cuotas por casa), ESPN (forma local/visitante), modelo Poisson mercado+forma, Gazzetta, Fantacalcio, Calciomercato.",
+    "detalle": "",
+    "origen": "bot"
+   }
+  },
+  {
+   "fecha": "2026-11-30",
+   "hora": "12:30",
+   "iso": "2026-11-30T12:30:00-05:00",
+   "parley": "P1H",
+   "tipo": "handicap",
+   "tipo_nombre": "handicap",
+   "partido": "Parley handicap (P1H) · 2 selecciones",
+   "competencia": "Serie A (J13) · LaLiga (J14)",
+   "n_selecciones": 2,
+   "cuota": 1.79,
+   "cuota_registrada": true,
+   "cuota_origen": "csv",
+   "resultado": "pendiente",
+   "unidades": null,
+   "selecciones": [
+    {
+     "partido": "Lecce vs Atalanta",
+     "competencia": "Serie A (J13)",
+     "seleccion": "Lecce +1.5",
+     "mercado": "Hándicap asiático +1.5 (90 min)",
+     "cuota": 1.35,
+     "resultado_partido": "",
+     "estado": "pendiente",
+     "hora": "12:30",
+     "iso": "2026-11-30T12:30:00-05:00",
+     "notas": "12:30 COT (fin ~14:25), primera pata. una casa de apuestas 1.35 (Fonbet 1.40, una casa de apuestas 1.363, Novibet/una casa de apuestas 1.34); una casa de apuestas/una casa de apuestas/una casa de apuestas/una casa de apuestas sin cuota AH verificada. Gana si Lecce gana, empata o pierde por 1; pierde si Atalanta gana por 2+ (sin devolución). Prob est 76% (mín 1.32) vs implícita 74.1%; modelo 72%. Atalanta fuera 1-1-3 (GF6 GC9) sin ninguna victoria por 2+; 12.º, recibe 24 en 12; sin Carnesecchi, Hien, Kossounou, Raspadori. Lecce sin Kaba, Ilic, Pierotti. Contra: Lecce en casa 1-0-4 (perdió 0-4 Roma y 0-2 Juve) y Atalanta ganó sus 3 últimas visitas al Via del Mare 9-0 global. Fuentes: OddsSafari (cuotas por casa), ESPN (forma local/visitante), modelo Poisson mercado+forma, Tuttosport, Sky Sport, Lottomatica. una casa de apuestas P1H 0.5u ($15.000) por cuotas AH no verificadas en sus casas."
+    },
+    {
+     "partido": "Espanyol vs Getafe",
+     "competencia": "LaLiga (J14)",
+     "seleccion": "Espanyol +0.25",
+     "mercado": "Hándicap asiático +0.25 (90 min)",
+     "cuota": 1.325,
+     "resultado_partido": "",
+     "estado": "pendiente",
+     "hora": "15:00",
+     "iso": "2026-11-30T15:00:00-05:00",
+     "notas": "15:00 COT (fin ~16:55), ÚLTIMA pata. una casa de apuestas 1.325 (Novibet/una casa de apuestas 1.34, una casa de apuestas 1.326); una casa de apuestas sin cuota AH verificada (1X2 una casa de apuestas 2.10/3.15/3.95). Gana si Espanyol gana; empate = media ganada (cuenta 1.1625 en el parley); pierde si gana Getafe. Prob est 50% gana / 31% empate / 19% pierde; mín 1.29 (mercado da Getafe 24%). Getafe fuera 0-0-6 sin marcar (GC14), 18.º, jugó el jueves en Georgia (Conference, perdió) y sin Djené (susp.), Uche, Juanmi, Carvajal. Espanyol 7 de 9 pts con Sarabia; sin Calatrava, Kike García, Urko, Riedel (susp.). Contra: Espanyol en casa 1-2-3 y aún sin ganar en casa con Sarabia; marca poco. Alternativa: Espanyol 0.0 (DNB) una casa de apuestas 1.45. Combinada 1.35x1.325=1.79; mín 1.70. Cobertura: Getafe 0.0 (DNB), ejemplo una casa de apuestas 2.675 (una casa de apuestas 2.93; una casa de apuestas sin verificar), h mín 2.60, H=0.20u ($6.000) solo si Lecce +1.5 ganó, antes de 15:00 COT. Netos con cobertura: Espanyol gana +0.19u; empate +0.28u; Getafe gana -0.165u. Fuentes: OddsSafari (cuotas por casa), ESPN (forma local/visitante), modelo Poisson mercado+forma, EFE/Infobae, Marca, OnceProbable."
+    }
+   ],
+   "argumento": {
+    "texto": "Lecce vs Atalanta: Lecce +1.5 — 12:30 COT (fin ~14:25), primera pata. una casa de apuestas 1.35 (Fonbet 1.40, una casa de apuestas 1.363, Novibet/una casa de apuestas 1.34); una casa de apuestas/una casa de apuestas/una casa de apuestas/una casa de apuestas sin cuota AH verificada. Gana si Lecce gana, empata o pierde por 1; pierde si Atalanta gana por 2+ (sin devolución). Prob est 76% (mín 1.32) vs implícita 74.1%; modelo 72%. Atalanta fuera 1-1-3 (GF6 GC9) sin ninguna victoria por 2+; 12.º, recibe 24 en 12; sin Carnesecchi, Hien, Kossounou, Raspadori. Lecce sin Kaba, Ilic, Pierotti. Contra: Lecce en casa 1-0-4 (perdió 0-4 Roma y 0-2 Juve) y Atalanta ganó sus 3 últimas visitas al Via del Mare 9-0 global. Fuentes: OddsSafari (cuotas por casa), ESPN (forma local/visitante), modelo Poisson mercado+forma, Tuttosport, Sky Sport, Lottomatica. una casa de apuestas P1H 0.5u ($15.000) por cuotas AH no verificadas en sus casas. Espanyol vs Getafe: Espanyol +0.25 — 15:00 COT (fin ~16:55), ÚLTIMA pata. una casa de apuestas 1.325 (Novibet/una casa de apuestas 1.34, una casa de apuestas 1.326); una casa de apuestas sin cuota AH verificada (1X2 una casa de apuestas 2.10/3.15/3.95). Gana si Espanyol gana; empate = media ganada (cuenta 1.1625 en el parley); pierde si gana Getafe. Prob est 50% gana / 31% empate / 19% pierde; mín 1.29 (mercado da Getafe 24%). Getafe fuera 0-0-6 sin marcar (GC14), 18.º, jugó el jueves en Georgia (Conference, perdió) y sin Djené (susp.), Uche, Juanmi, Carvajal. Espanyol 7 de 9 pts con Sarabia; sin Calatrava, Kike García, Urko, Riedel (susp.). Contra: Espanyol en casa 1-2-3 y aún sin ganar en casa con Sarabia; marca poco. Alternativa: Espanyol 0.0 (DNB) una casa de apuestas 1.45. Combinada 1.35x1.325=1.79; mín 1.70. Cobertura: Getafe 0.0 (DNB), ejemplo una casa de apuestas 2.675 (una casa de apuestas 2.93; una casa de apuestas sin verificar), h mín 2.60, H=0.20u ($6.000) solo si Lecce +1.5 ganó, antes de 15:00 COT. Netos con cobertura: Espanyol gana +0.19u; empate +0.28u; Getafe gana -0.165u. Fuentes: OddsSafari (cuotas por casa), ESPN (forma local/visitante), modelo Poisson mercado+forma, EFE/Infobae, Marca, OnceProbable.",
+    "detalle": "",
+    "origen": "bot"
+   }
+  },
+  {
+   "fecha": "2026-11-30",
+   "hora": "13:00",
+   "iso": "2026-11-30T13:00:00-05:00",
+   "parley": "P1",
+   "tipo": "muy_conservador",
+   "tipo_nombre": "muy_conservador",
+   "partido": "Parley muy_conservador (P1) · 2 selecciones",
+   "competencia": "Eliteserien (J28) · Serie A (J13)",
+   "n_selecciones": 2,
+   "cuota": 1.54,
+   "cuota_registrada": true,
+   "cuota_origen": "csv",
+   "resultado": "pendiente",
+   "unidades": null,
+   "selecciones": [
+    {
+     "partido": "Lillestrøm vs HamKam",
+     "competencia": "Eliteserien (J28)",
+     "seleccion": "Más de 1.5 goles",
+     "mercado": "Total goles (90 min)",
+     "cuota": 1.15,
+     "resultado_partido": "",
+     "estado": "pendiente",
+     "hora": "13:00",
+     "iso": "2026-11-30T13:00:00-05:00",
+     "notas": "13:00 COT (fin ~14:55), primera pierna. una casa de apuestas 1.15 (Novibet 1.16, Interwetten/Fonbet 1.15, una casa de apuestas 1.143). Prob est 88% (mín 1.14) vs implícita 87.0%; modelo 85%. Lillestrøm en casa 13/13 con 2+ goles (GF25 GC21); HamKam fuera 11/13 (GC27 en 13). Lillestrøm 4.º pelea el bronce; HamKam 11.º busca asegurar la permanencia (Coro). Contra: HamKam 0-0 en Aalesund y 0-1 en Sarpsborg; Lillestrøm fuera deja muchas vallas invictas. Fuentes: OddsSafari (cuotas por casa), ESPN (forma local/visitante), modelo Poisson mercado+forma, eliteserien.no, Coro, hamkam.no. una casa de apuestas P1 1.5u ($45.000)."
+    },
+    {
+     "partido": "Cagliari vs AC Milan",
+     "competencia": "Serie A (J13)",
+     "seleccion": "Menos de 3.5 goles",
+     "mercado": "Total goles (90 min)",
+     "cuota": 1.34,
+     "resultado_partido": "",
+     "estado": "pendiente",
+     "hora": "14:45",
+     "iso": "2026-11-30T14:45:00-05:00",
+     "notas": "14:45 COT (fin ~16:40), ÚLTIMA pierna. una casa de apuestas 1.34 (888 1.364, Fonbet 1.35, una casa de apuestas 1.342, una casa de apuestas 1.333). Prob est 78% (mín 1.28) vs implícita 74.6%; modelo 74%. Cagliari en casa 5/5 con 3 o menos (GF3 GC4) y 2.º peor ataque (10 goles); Milan fuera 3-3-0 con 5/6 en 3 o menos. Milan jugó el jueves en El Pireo (Europa League; Amorim: 'algunos jugadores muy cansados') y sin Modric, Pavlovic, Bartesaghi, Gabbia, Saelemaekers, Loftus-Cheek, Chukwueze; Cagliari sin Felici y Liteta. Contra: Milan con 3 victorias seguidas y 18 goles en casa; Cagliari perdió 2-4 en Roma. Combinada 1.15x1.34=1.54; mín 1.46. Sin cobertura: Lillestrøm-HamKam termina después del inicio de Cagliari-Milan. Fuentes: OddsSafari (cuotas por casa), ESPN (forma local/visitante), modelo Poisson mercado+forma, acmilan.com, Sky Sport, Pianeta Milan, TuttoFantacalcio."
+    }
+   ],
+   "argumento": {
+    "texto": "Lillestrøm vs HamKam: Más de 1.5 goles — 13:00 COT (fin ~14:55), primera pierna. una casa de apuestas 1.15 (Novibet 1.16, Interwetten/Fonbet 1.15, una casa de apuestas 1.143). Prob est 88% (mín 1.14) vs implícita 87.0%; modelo 85%. Lillestrøm en casa 13/13 con 2+ goles (GF25 GC21); HamKam fuera 11/13 (GC27 en 13). Lillestrøm 4.º pelea el bronce; HamKam 11.º busca asegurar la permanencia (Coro). Contra: HamKam 0-0 en Aalesund y 0-1 en Sarpsborg; Lillestrøm fuera deja muchas vallas invictas. Fuentes: OddsSafari (cuotas por casa), ESPN (forma local/visitante), modelo Poisson mercado+forma, eliteserien.no, Coro, hamkam.no. una casa de apuestas P1 1.5u ($45.000). Cagliari vs AC Milan: Menos de 3.5 goles — 14:45 COT (fin ~16:40), ÚLTIMA pierna. una casa de apuestas 1.34 (888 1.364, Fonbet 1.35, una casa de apuestas 1.342, una casa de apuestas 1.333). Prob est 78% (mín 1.28) vs implícita 74.6%; modelo 74%. Cagliari en casa 5/5 con 3 o menos (GF3 GC4) y 2.º peor ataque (10 goles); Milan fuera 3-3-0 con 5/6 en 3 o menos. Milan jugó el jueves en El Pireo (Europa League; Amorim: 'algunos jugadores muy cansados') y sin Modric, Pavlovic, Bartesaghi, Gabbia, Saelemaekers, Loftus-Cheek, Chukwueze; Cagliari sin Felici y Liteta. Contra: Milan con 3 victorias seguidas y 18 goles en casa; Cagliari perdió 2-4 en Roma. Combinada 1.15x1.34=1.54; mín 1.46. Sin cobertura: Lillestrøm-HamKam termina después del inicio de Cagliari-Milan. Fuentes: OddsSafari (cuotas por casa), ESPN (forma local/visitante), modelo Poisson mercado+forma, acmilan.com, Sky Sport, Pianeta Milan, TuttoFantacalcio.",
+    "detalle": "",
+    "origen": "bot"
+   }
+  },
+  {
+   "fecha": "2026-11-30",
+   "hora": "13:00",
+   "iso": "2026-11-30T13:00:00-05:00",
+   "parley": "P2",
+   "tipo": "muy_conservador",
+   "tipo_nombre": "muy_conservador",
+   "partido": "Parley muy_conservador (P2) · 2 selecciones",
+   "competencia": "Superliga Dinamarca (J16) · Liga Portugal (J12)",
+   "n_selecciones": 2,
+   "cuota": 1.51,
+   "cuota_registrada": true,
+   "cuota_origen": "csv",
+   "resultado": "pendiente",
+   "unidades": null,
+   "selecciones": [
+    {
+     "partido": "Odense BK vs FC Nordsjælland",
+     "competencia": "Superliga Dinamarca (J16)",
+     "seleccion": "Más de 1.5 goles",
+     "mercado": "Total goles (90 min)",
+     "cuota": 1.16,
+     "resultado_partido": "",
+     "estado": "pendiente",
+     "hora": "13:00",
+     "iso": "2026-11-30T13:00:00-05:00",
+     "notas": "13:00 COT (fin ~14:55), primera pierna. una casa de apuestas 1.16 (una casa de apuestas 1.125). Prob est 88% (mín 1.14) vs implícita 86.2%; modelo 85%. OB en casa 6/7 con 2+ goles; Nordsjælland fuera 8/8 con 2+ (GF17 GC14) y viene de 5-0 y 6-1. OB sin Ulrik Yttergård Jenssen (susp.) ni William Martin; Niemiec duda; Nordsjælland sin Alio, Salquist duda. Contra: el duelo de octubre terminó 0-0; OB ganó 1-0 a Sønderjyske en casa. Fuentes: OddsSafari (cuotas por casa), ESPN (forma local/visitante), modelo Poisson mercado+forma, kamptid.dk, FotMob. una casa de apuestas P2 1u ($30.000)."
+    },
+    {
+     "partido": "Benfica vs Famalicão",
+     "competencia": "Liga Portugal (J12)",
+     "seleccion": "Menos de 4.5 goles",
+     "mercado": "Total goles (90 min)",
+     "cuota": 1.3,
+     "resultado_partido": "",
+     "estado": "pendiente",
+     "hora": "15:15",
+     "iso": "2026-11-30T15:15:00-05:00",
+     "notas": "15:15 COT (fin ~17:10), ÚLTIMA pierna. una casa de apuestas 1.30 (Novibet 1.30, 888/una casa de apuestas 1.333, una casa de apuestas 1.286). Prob est 79% (mín 1.27) vs implícita 76.9%; modelo 77.5%. Benfica en casa 5/5 con 4 o menos (GF10 GC4); Famalicão 10/11 con 4 o menos. Benfica sin Barreiro ni Umeh, Aursnes duda; Famalicão sin Mattara ni Szücs. Contra: Benfica fuera hizo 20 goles en 6 y el favoritismo (1.20) admite goleada 4-1/5-0. Combinada 1.16x1.30=1.51; mín 1.44. Cobertura: Más de 4.5 Benfica-Famalicão una casa de apuestas 3.40 (Novibet 3.60), h mín 3.20, H=0.30u ($9.000) solo si OB-Nordsjælland dio el Más de 1.5, antes de 15:15 COT. Netos: gana +0.21u; falla la última -0.28u. Fuentes: OddsSafari (cuotas por casa), ESPN (forma local/visitante), modelo Poisson mercado+forma, A Bola, Record, Flashscore."
+    }
+   ],
+   "argumento": {
+    "texto": "Odense BK vs FC Nordsjælland: Más de 1.5 goles — 13:00 COT (fin ~14:55), primera pierna. una casa de apuestas 1.16 (una casa de apuestas 1.125). Prob est 88% (mín 1.14) vs implícita 86.2%; modelo 85%. OB en casa 6/7 con 2+ goles; Nordsjælland fuera 8/8 con 2+ (GF17 GC14) y viene de 5-0 y 6-1. OB sin Ulrik Yttergård Jenssen (susp.) ni William Martin; Niemiec duda; Nordsjælland sin Alio, Salquist duda. Contra: el duelo de octubre terminó 0-0; OB ganó 1-0 a Sønderjyske en casa. Fuentes: OddsSafari (cuotas por casa), ESPN (forma local/visitante), modelo Poisson mercado+forma, kamptid.dk, FotMob. una casa de apuestas P2 1u ($30.000). Benfica vs Famalicão: Menos de 4.5 goles — 15:15 COT (fin ~17:10), ÚLTIMA pierna. una casa de apuestas 1.30 (Novibet 1.30, 888/una casa de apuestas 1.333, una casa de apuestas 1.286). Prob est 79% (mín 1.27) vs implícita 76.9%; modelo 77.5%. Benfica en casa 5/5 con 4 o menos (GF10 GC4); Famalicão 10/11 con 4 o menos. Benfica sin Barreiro ni Umeh, Aursnes duda; Famalicão sin Mattara ni Szücs. Contra: Benfica fuera hizo 20 goles en 6 y el favoritismo (1.20) admite goleada 4-1/5-0. Combinada 1.16x1.30=1.51; mín 1.44. Cobertura: Más de 4.5 Benfica-Famalicão una casa de apuestas 3.40 (Novibet 3.60), h mín 3.20, H=0.30u ($9.000) solo si OB-Nordsjælland dio el Más de 1.5, antes de 15:15 COT. Netos: gana +0.21u; falla la última -0.28u. Fuentes: OddsSafari (cuotas por casa), ESPN (forma local/visitante), modelo Poisson mercado+forma, A Bola, Record, Flashscore.",
+    "detalle": "",
+    "origen": "bot"
+   }
+  },
+  {
+   "fecha": "2026-11-30",
+   "hora": "11:30",
+   "iso": "2026-11-30T11:30:00-05:00",
+   "parley": "P3",
+   "tipo": "muy_conservador",
+   "tipo_nombre": "muy_conservador",
+   "partido": "Parley muy_conservador (P3) · 2 selecciones",
+   "competencia": "Premier League Rusia (J16) · Liga Portugal (J12)",
+   "n_selecciones": 2,
+   "cuota": 1.53,
+   "cuota_registrada": true,
+   "cuota_origen": "csv",
+   "resultado": "pendiente",
+   "unidades": null,
+   "selecciones": [
+    {
+     "partido": "Fakel Voronezh vs Spartak Moscú",
+     "competencia": "Premier League Rusia (J16)",
+     "seleccion": "Menos de 3.5 goles",
+     "mercado": "Total goles (90 min)",
+     "cuota": 1.35,
+     "resultado_partido": "",
+     "estado": "pendiente",
+     "hora": "11:30",
+     "iso": "2026-11-30T11:30:00-05:00",
+     "notas": "11:30 COT (fin ~13:25), primera pierna. una casa de apuestas 1.35 (solo 3 casas en OddsSafari: una casa de apuestas, Fonbet, Novibet); una casa de apuestas/una casa de apuestas/una casa de apuestas/una casa de apuestas sin cuota verificada. Prob est 77% (mín 1.30) vs implícita 74.1%; modelo 74%. Fakel en casa 6/8 con 3 o menos (GF4 GC13), sale con 5-3-2; Spartak fuera 6/7 con 3 o menos y sin Barco, Dmitriev ni Zorin; Fakel sin Koksharov ni Alshin. Contra: Fakel recibió 0-5 de Lokomotiv en casa; Spartak marca 28 en 15. Fuentes: OddsSafari (cuotas por casa), ESPN (forma local/visitante), modelo Poisson mercado+forma, Stavka TV, Sport-Express, Sports.ru. una casa de apuestas P3 0.5u ($15.000) por cuota no verificada en sus casas y valor estrecho."
+    },
+    {
+     "partido": "Casa Pia vs Braga",
+     "competencia": "Liga Portugal (J12)",
+     "seleccion": "Braga o empate (X2)",
+     "mercado": "Doble oportunidad (90 min)",
+     "cuota": 1.13,
+     "resultado_partido": "",
+     "estado": "pendiente",
+     "hora": "15:15",
+     "iso": "2026-11-30T15:15:00-05:00",
+     "notas": "15:15 COT (fin ~17:10), ÚLTIMA pierna. una casa de apuestas 1.13 (Interwetten 1.12, una casa de apuestas/una casa de apuestas 1.10-1.11). Prob est 89% (mín 1.12) vs implícita 88.5%; modelo 86%. Casa Pia en casa 0-0-5 (GF1 GC15); Braga fuera 2-2-2. Casa Pia sin André Gomes; Braga sin Niakaté ni Vítor Carvalho, Arrey-Mbi con gripe y Wind duda. Contra: Braga irregular fuera (perdió en Nacional y Estrela) y Casa Pia ganó 2 fuera. Combinada 1.35x1.13=1.53; mín 1.46. Cobertura: Casa Pia gana (1) una casa de apuestas 6.80 (una casa de apuestas 7.00), H=0.05u ($2.000) solo si Fakel-Spartak dio el Menos de 3.5, antes de 15:15 COT. Netos: gana +0.21u; falla la última -0.21u. Fuentes: OddsSafari (cuotas por casa), ESPN (forma local/visitante), modelo Poisson mercado+forma, SAPO, Dia de Jogo, Flashscore."
+    }
+   ],
+   "argumento": {
+    "texto": "Fakel Voronezh vs Spartak Moscú: Menos de 3.5 goles — 11:30 COT (fin ~13:25), primera pierna. una casa de apuestas 1.35 (solo 3 casas en OddsSafari: una casa de apuestas, Fonbet, Novibet); una casa de apuestas/una casa de apuestas/una casa de apuestas/una casa de apuestas sin cuota verificada. Prob est 77% (mín 1.30) vs implícita 74.1%; modelo 74%. Fakel en casa 6/8 con 3 o menos (GF4 GC13), sale con 5-3-2; Spartak fuera 6/7 con 3 o menos y sin Barco, Dmitriev ni Zorin; Fakel sin Koksharov ni Alshin. Contra: Fakel recibió 0-5 de Lokomotiv en casa; Spartak marca 28 en 15. Fuentes: OddsSafari (cuotas por casa), ESPN (forma local/visitante), modelo Poisson mercado+forma, Stavka TV, Sport-Express, Sports.ru. una casa de apuestas P3 0.5u ($15.000) por cuota no verificada en sus casas y valor estrecho. Casa Pia vs Braga: Braga o empate (X2) — 15:15 COT (fin ~17:10), ÚLTIMA pierna. una casa de apuestas 1.13 (Interwetten 1.12, una casa de apuestas/una casa de apuestas 1.10-1.11). Prob est 89% (mín 1.12) vs implícita 88.5%; modelo 86%. Casa Pia en casa 0-0-5 (GF1 GC15); Braga fuera 2-2-2. Casa Pia sin André Gomes; Braga sin Niakaté ni Vítor Carvalho, Arrey-Mbi con gripe y Wind duda. Contra: Braga irregular fuera (perdió en Nacional y Estrela) y Casa Pia ganó 2 fuera. Combinada 1.35x1.13=1.53; mín 1.46. Cobertura: Casa Pia gana (1) una casa de apuestas 6.80 (una casa de apuestas 7.00), H=0.05u ($2.000) solo si Fakel-Spartak dio el Menos de 3.5, antes de 15:15 COT. Netos: gana +0.21u; falla la última -0.21u. Fuentes: OddsSafari (cuotas por casa), ESPN (forma local/visitante), modelo Poisson mercado+forma, SAPO, Dia de Jogo, Flashscore.",
     "detalle": "",
     "origen": "bot"
    }
