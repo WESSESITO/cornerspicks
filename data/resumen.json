@@ -1,6 +1,6 @@
 {
- "generado": "2026-11-30 06:32",
- "generado_iso": "2026-11-30T06:32:00-05:00",
+ "generado": "2026-12-02 06:06",
+ "generado_iso": "2026-12-02T06:06:00-05:00",
  "bots": [
   {
    "bot": "over_corners",
@@ -14,8 +14,8 @@
     "unidades": -2.8,
     "roi": -1.13,
     "cuota_media": 1.59,
-    "total": 249,
-    "pendientes": 0,
+    "total": 261,
+    "pendientes": 12,
     "otros": 1,
     "con_cuota": 248,
     "sin_cuota": 0,
@@ -481,17 +481,17 @@
    "nombre": "Parley Picks",
    "mercado": "Parley diario de fútbol (3 a 4 selecciones): resultado, ambos marcan, doble oportunidad o total de goles",
    "resumen": {
-    "resueltas": 62,
-    "aciertos": 39,
-    "errores": 23,
-    "pct": 62.9,
-    "unidades": 2.98,
-    "roi": 4.81,
-    "cuota_media": 1.83,
-    "total": 66,
-    "pendientes": 4,
+    "resueltas": 70,
+    "aciertos": 44,
+    "errores": 26,
+    "pct": 62.86,
+    "unidades": 2.74,
+    "roi": 3.91,
+    "cuota_media": 1.8,
+    "total": 70,
+    "pendientes": 0,
     "otros": 0,
-    "con_cuota": 62,
+    "con_cuota": 70,
     "sin_cuota": 0
    },
    "serie": [
@@ -784,10 +784,30 @@
      "acum_aciertos": 39,
      "acum_pct": 62.9,
      "acum_unidades": 2.98
+    },
+    {
+     "fecha": "2026-11-30",
+     "dia_picks": 4,
+     "dia_aciertos": 4,
+     "dia_unidades": 2.37,
+     "acum_resueltas": 66,
+     "acum_aciertos": 43,
+     "acum_pct": 65.15,
+     "acum_unidades": 5.35
+    },
+    {
+     "fecha": "2026-12-01",
+     "dia_picks": 4,
+     "dia_aciertos": 1,
+     "dia_unidades": -2.61,
+     "acum_resueltas": 70,
+     "acum_aciertos": 44,
+     "acum_pct": 62.86,
+     "acum_unidades": 2.74
     }
    ],
    "desde": "2026-10-27",
-   "hasta": "2026-11-29"
+   "hasta": "2026-12-01"
   }
  ]
 }
